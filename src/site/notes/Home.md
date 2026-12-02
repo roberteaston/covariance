@@ -5,18 +5,18 @@
 ## Welcome to Covariance
 ---
 
-<p><span><div data-callout-metadata="" data-callout-fold="" data-callout="quote" class="callout node-insert-event"><div class="callout-title" dir="auto"><div class="callout-icon"><svg width="16" height="16"></svg></div><div class="callout-title-inner"><a data-tooltip-position="top" aria-label="Riehl - Category Theory in Context.pdf &gt; page=31" data-href="Riehl - Category Theory in Context.pdf#page=31" href="Riehl - Category Theory in Context.pdf#page=31" class="internal-link" target="_blank" rel="noopener nofollow">John Baez</a> | <a data-tooltip-position="top" aria-label="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors.md" data-href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors.md" href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors.md" class="internal-link" target="_blank" rel="noopener nofollow">Functors</a></div></div><div class="callout-content">
-<p dir="auto">...every sufficiently good analogy is yearning to become a functor.</p>
+<p><span><div class="callout node-insert-event" data-callout="quote" data-callout-fold="" data-callout-metadata=""><div class="callout-title" dir="auto"><div class="callout-icon"><svg width="16" height="16"></svg></div><div class="callout-title-inner"><a class="internal-link" href="Vakil - The Rising Sea.pdf#page=25" data-href="Vakil - The Rising Sea.pdf#page=25" aria-label="Vakil - The Rising Sea.pdf &gt; page=25" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Brian Conrad</a> | <a class="internal-link" href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors.md" data-href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors.md" aria-label="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Functors</a></div></div><div class="callout-content">
+<p dir="auto">Before functoriality, people lived in caves.</p>
 </div></div></span></p>
 
 ## Recently updated notes
 ---
 
-| Note                                                                                                                            | Last Updated                |
-| ------------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
-| [[40-49 Knowledge/41 Mathematics/Lie theory/Lie algebras/Lie algebras\|Lie algebras]]                                        | 9:16 AM - October 19, 2026  |
-| [[40-49 Knowledge/41 Mathematics/Category theory/Categorification/Vertical categorification\|Vertical categorification]]     | 12:40 PM - October 13, 2026 |
-| [[40-49 Knowledge/41 Mathematics/Category theory/Categorification/Horizontal categorification\|Horizontal categorification]] | 12:36 PM - October 13, 2026 |
+| Note                                                                                                                                                            | Last Updated                |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
+| [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties III - Yoneda's Lemma\|Universal Properties III - Yoneda's Lemma]] | 7:58 AM - December 02, 2026 |
+| [[40-49 Knowledge/41 Mathematics/Category theory/Adjoints/Adjoints\|Adjoints]]                                                                               | 5:05 PM - December 01, 2026 |
+| [[40-49 Knowledge/41 Mathematics/Lie theory/Lie algebras/Lie algebras\|Lie algebras]]                                                                        | 9:16 AM - October 19, 2026  |
 
 { .block-language-dataview}
 
@@ -50,7 +50,7 @@
 > | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Ab-categories\|Ab-categories]]                                                                                                         | 6:51 AM - December 01, 2025   |
 > | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Abelian categories\|Abelian categories]]                                                                                               | 6:55 AM - December 01, 2025   |
 > | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Additive categories\|Additive categories]]                                                                                             | 6:53 AM - December 01, 2025   |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Adjoints/Adjoints\|Adjoints]]                                                                                                                             | 8:45 PM - October 07, 2025    |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Adjoints/Adjoints\|Adjoints]]                                                                                                                             | 5:05 PM - December 01, 2026   |
 > | [[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Categories\|Categories]]                                                                                                                 | 7:55 PM - October 07, 2025    |
 > | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Chain complexes\|Chain complexes]]                                                                                                     | 12:34 PM - March 31, 2025     |
 > | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Diagram chases without elements\|Diagram chases without elements]]                                                                     | 7:26 PM - November 23, 2024   |
@@ -70,7 +70,7 @@
 > | [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal arrows and elements\|Universal arrows and elements]]                                                                       | 12:48 PM - March 31, 2025     |
 > | [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties I - Inspiring Examples\|Universal Properties I - Inspiring Examples]]                                           | 7:56 PM - October 07, 2025    |
 > | [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties II - Commutative diagrams, cones and limits\|Universal Properties II - Commutative diagrams, cones and limits]] | 3:08 PM - August 06, 2025     |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties III - Yoneda's Lemma\|Universal Properties III - Yoneda's Lemma]]                                               | 10:14 AM - October 17, 2025   |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties III - Yoneda's Lemma\|Universal Properties III - Yoneda's Lemma]]                                               | 7:58 AM - December 02, 2026   |
 > | [[40-49 Knowledge/41 Mathematics/Category theory/Categorification/Vertical categorification\|Vertical categorification]]                                                                                   | 12:40 PM - October 13, 2026   |
 > 
 { .block-language-dataview}
