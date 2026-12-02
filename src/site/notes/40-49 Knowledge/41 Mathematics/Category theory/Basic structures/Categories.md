@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/basic-structures/categories/","tags":["category_theory","quotes"],"updated":"2026-12-02T13:20:01-08:00","dg-note-properties":{"references":["[[Maclane - Categories for the Working Mathematician.pdf#page=20|Categories for the Working Mathematician]]","[[Riehl - Category Theory in Context.pdf#page=21|Category Theory in Context]]"],"last updated":"2026-12-02T13:20:01-08:00","related":["[[Examples of categories]]"],"tags":["category_theory","quotes"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/basic-structures/categories/","tags":["category_theory","quotes"],"updated":"2025-10-07T19:55:21-07:00","dg-note-properties":{"references":["[[Maclane - Categories for the Working Mathematician.pdf#page=20|Categories for the Working Mathematician]]","[[Riehl - Category Theory in Context.pdf#page=21|Category Theory in Context]]"],"last updated":"2026-12-02T13:27:46-08:00","related":["[[Examples of categories]]"],"tags":["category_theory","quotes"]}}
 ---
 
 ## Motivation
@@ -26,7 +26,7 @@ There is a second, less obvious benefit to studying category theory that I perso
 
 Any formal definition of *category* is admittedly a bit clunky, so remember the general idea: you have *objects* and you have *arrows* between those objects.
 
-> [!definition] Category
+> [!note] Definition of category
 > A **category** consists of the following data:
 > - A collection^[Here we use the word "collection" (as opposed to "set") to allow for set theory technicalities, such as a "class" of objects. For our purposes you can assume the objects of our categories form a set.] of **objects**
 > - A collection of **arrows**
