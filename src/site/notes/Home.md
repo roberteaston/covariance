@@ -5,8 +5,8 @@
 ## Welcome to Covariance
 ---
 
-<p><span><div class="callout node-insert-event" data-callout="quote" data-callout-fold="" data-callout-metadata=""><div class="callout-title" dir="auto"><div class="callout-icon"><svg width="16" height="16"></svg></div><div class="callout-title-inner"><a class="internal-link" href="Vakil - The Rising Sea.pdf#page=25" data-href="Vakil - The Rising Sea.pdf#page=25" aria-label="Vakil - The Rising Sea.pdf &gt; page=25" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Brian Conrad</a> | <a class="internal-link" href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors.md" data-href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors.md" aria-label="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Functors</a></div></div><div class="callout-content">
-<p dir="auto">Before functoriality, people lived in caves.</p>
+<p><span><div class="callout node-insert-event" data-callout="quote" data-callout-fold="" data-callout-metadata="" dir="auto"><div class="callout-title"><div class="callout-icon"><svg width="16" height="16"></svg></div><div class="callout-title-inner">Everyone (probably) | <a class="internal-link" href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations.md" data-href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations.md" aria-label="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Natural transformations</a></div></div><div class="callout-content">
+<p dir="auto">A natural transformation is a morphism between functors.</p>
 </div></div></span></p>
 
 ## Recently updated notes
