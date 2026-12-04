@@ -5,18 +5,18 @@
 ## Welcome to Covariance
 ---
 
-<p><span><div class="callout node-insert-event" data-callout="quote" data-callout-fold="" data-callout-metadata="" dir="auto"><div class="callout-title"><div class="callout-icon"><svg width="16" height="16"></svg></div><div class="callout-title-inner">Everyone (probably) | <a class="internal-link" href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations.md" data-href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations.md" aria-label="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Natural transformations</a></div></div><div class="callout-content">
-<p dir="auto">A natural transformation is a morphism between functors.</p>
+<p><span><div class="callout node-insert-event" data-callout="quote" data-callout-fold="" data-callout-metadata="" dir="auto"><div class="callout-title"><div class="callout-icon"><svg width="16" height="16"></svg></div><div class="callout-title-inner"><a class="internal-link" href="Vakil - The Rising Sea.pdf#page=25" data-href="Vakil - The Rising Sea.pdf#page=25" aria-label="Vakil - The Rising Sea.pdf &gt; page=25" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Brian Conrad</a> | <a class="internal-link" href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors.md" data-href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors.md" aria-label="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Functors</a></div></div><div class="callout-content">
+<p dir="auto">Before functoriality, people lived in caves.</p>
 </div></div></span></p>
 
 ## Recently updated notes
 ---
 
-| Note                                                                                                                          | Last Updated                 |
-| ----------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
-| [[40-49 Knowledge/41 Mathematics/Algebra theory/Algebras\|Algebras]]                                                       | 12:39 PM - December 04, 2026 |
-| [[10-19 Teaching/11 Classes/Legacy (Quarter system)/MATH 561 - Graduate Algebra/2025 - Fall/MATH 561 Home\|MATH 561 Home]] | 2:43 PM - December 02, 2026  |
-| [[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Categories\|Categories]]                                 | 1:27 PM - December 02, 2026  |
+| Note                                                                                                                          | Last Updated                |
+| ----------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
+| [[40-49 Knowledge/41 Mathematics/Algebra theory/Algebras\|Algebras]]                                                       | 1:00 PM - December 04, 2026 |
+| [[10-19 Teaching/11 Classes/Legacy (Quarter system)/MATH 561 - Graduate Algebra/2025 - Fall/MATH 561 Home\|MATH 561 Home]] | 2:43 PM - December 02, 2026 |
+| [[40-49 Knowledge/41 Mathematics/Group theory/Basic definitions and examples/Groups\|Groups]]                              | 2:29 PM - December 02, 2026 |
 
 { .block-language-dataview}
 
@@ -27,13 +27,13 @@
 
 > [!summary]- Algebra theory
 > Not to be confused with the general concept of *algebra* (abstract or otherwise), an [[40-49 Knowledge/41 Mathematics/Algebra theory/Algebras#^32e02b\|algebra]] is an algebraic structure similar to a [[40-49 Knowledge/41 Mathematics/Module theory/Basic definitions and examples/Modules#^ac6884\|module]], only with two internal binary operations.
->  | Note                                                                                                                      | Last Updated                 |
-> | ------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
-> | [[40-49 Knowledge/41 Mathematics/Algebra theory/Algebras\|Algebras]]                                                   | 12:39 PM - December 04, 2026 |
-> | [[40-49 Knowledge/41 Mathematics/Algebra theory/Exterior algebras\|Exterior algebras]]                                 | 2:27 PM - November 06, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric algebras\|Symmetric algebras]]                               | 7:39 PM - November 02, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric and alternating tensors\|Symmetric and alternating tensors]] | 1:45 PM - November 04, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Algebra theory/Tensor algebras\|Tensor algebras]]                                     | 7:42 PM - November 02, 2025  |
+>  | Note                                                                                                                      | Last Updated                |
+> | ------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
+> | [[40-49 Knowledge/41 Mathematics/Algebra theory/Algebras\|Algebras]]                                                   | 1:00 PM - December 04, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Algebra theory/Exterior algebras\|Exterior algebras]]                                 | 2:27 PM - November 06, 2025 |
+> | [[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric algebras\|Symmetric algebras]]                               | 7:39 PM - November 02, 2025 |
+> | [[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric and alternating tensors\|Symmetric and alternating tensors]] | 1:45 PM - November 04, 2025 |
+> | [[40-49 Knowledge/41 Mathematics/Algebra theory/Tensor algebras\|Tensor algebras]]                                     | 7:42 PM - November 02, 2025 |
 > 
 { .block-language-dataview}
 
@@ -114,11 +114,14 @@
 { .block-language-dataview}
 
 > [!summary]- Group theory
->  | Note                                                                                                                 | Last Updated             |
-> | -------------------------------------------------------------------------------------------------------------------- | ------------------------ |
-> | [[40-49 Knowledge/41 Mathematics/Group theory/Basic definitions and examples/Normal subgroups\|Normal subgroups]] | 7:25 AM - March 31, 2025 |
+>  | Note                                                                                                                 | Last Updated                |
+> | -------------------------------------------------------------------------------------------------------------------- | --------------------------- |
+> | [[40-49 Knowledge/41 Mathematics/Group theory/Basic definitions and examples/Groups\|Groups]]                     | 2:29 PM - December 02, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Group theory/Basic definitions and examples/Normal subgroups\|Normal subgroups]] | 7:25 AM - March 31, 2025    |
 > 
 { .block-language-dataview}
+{ #summary-group-theory}
+
 
 > [!summary]- Module theory
 >  | Note                                                                                                                                                                                                                                                  | Last Updated                 |
