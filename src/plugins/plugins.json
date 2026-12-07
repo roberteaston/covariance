@@ -19,6 +19,25 @@
         "src/plugins/light-dark-mode/templates/head.njk",
         "src/plugins/light-dark-mode/tests/themeModes.test.cjs"
       ]
+    },
+    "callout-links": {
+      "repo": "koltensaccount/garden-plugin-callout-links",
+      "installedVersion": "1.0.1",
+      "installedRef": "v1.0.1",
+      "installedAt": "2026-12-07T01:55:01.549Z",
+      "enabled": true,
+      "files": [
+        "src/plugins/callout-links/LICENSE",
+        "src/plugins/callout-links/README.md",
+        "src/plugins/callout-links/assets/callout-links.js",
+        "src/plugins/callout-links/garden-plugin.json",
+        "src/plugins/callout-links/index.js",
+        "src/plugins/callout-links/lib/callout-links.cjs",
+        "src/plugins/callout-links/package.json",
+        "src/plugins/callout-links/screenshot.png",
+        "src/plugins/callout-links/styles/callout-links.css",
+        "src/plugins/callout-links/tests/callout-links.test.cjs"
+      ]
     }
   }
 }

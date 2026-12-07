@@ -1,0 +1,37 @@
+{
+  "id": "callout-links",
+  "name": "Callout Links",
+  "version": "1.0.1",
+  "description": "Seamless unframed callout embeds, clickable source titles, jump highlights, callout hover previews, and print/PDF hygiene for Obsidian Callout Links.",
+  "author": "Kolten",
+  "hooks": "index.js",
+  "styles": [
+    "styles/callout-links.css"
+  ],
+  "scripts": [
+    "assets/callout-links.js"
+  ],
+  "settings": [
+    {
+      "key": "calloutTypes",
+      "name": "Callout types",
+      "description": "Leave empty to apply to every callout type, or list comma-separated callout types (e.g. definition, theorem, quote).",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "key": "enableTitleLinks",
+      "name": "Clickable titles on embedded callouts",
+      "description": "Turn embedded callout titles into links back to their published source notes. Unpublished/private source notes stay unlinked.",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "enableCalloutPreviews",
+      "name": "Callout hover previews",
+      "description": "Show the targeted callout cleanly when hovering internal block-reference links.",
+      "type": "boolean",
+      "default": true
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+/* Callout Links for Digital Garden
+   Theme-agnostic presentation for native Obsidian block-linked callouts and
+   whole-callout transclusions. */
+
+/* Comfortable sticky-header scroll clearance for any anchor-linked callout */
+main.content .callout[data-callout][id] {
+  scroll-margin-top: max(96px, calc(var(--dg-sidebar-top, 75px) + 18px));
+}
+
+/* Brief, restrained target highlight pulse on anchor navigation */
+@keyframes cl-target-pulse {
+  0% {
+    outline: 1.5px solid var(--text-accent, var(--link-color, currentColor));
+    outline-offset: 3px;
+  }
+  60% {
+    outline: 1.5px solid var(--text-accent, var(--link-color, currentColor));
+    outline-offset: 3px;
+  }
+  100% {
+    outline: 1.5px solid transparent;
+    outline-offset: 3px;
+  }
+}
+
+main.content .callout[data-callout][id]:target {
+  animation: cl-target-pulse 1.2s ease-out forwards;
+}
+
+/* Seamless unframed whole-callout transclusions (fallback scoped to default all-types mode) */
+main.content .transclusion.internal-embed.cl-callout-embed,
+body:not([data-cl-callout-types]) main.content .transclusion.internal-embed:is(
+  :has(> .markdown-embed > .callout:only-child),
+  :has(> .markdown-embed > .markdown-embed-title + .callout:last-child)
+) {
+  position: relative;
+  margin-block: 1.25em !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+main.content .transclusion.internal-embed.cl-callout-embed > .markdown-embed,
+body:not([data-cl-callout-types]) main.content .transclusion.internal-embed:is(
+  :has(> .markdown-embed > .callout:only-child),
+  :has(> .markdown-embed > .markdown-embed-title + .callout:last-child)
+) > .markdown-embed {
+  border: 0 !important;
+  border-inline-start: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+main.content .transclusion.internal-embed.cl-callout-embed > .markdown-embed > .markdown-embed-title,
+body:not([data-cl-callout-types]) main.content .transclusion.internal-embed:is(
+  :has(> .markdown-embed > .callout:only-child),
+  :has(> .markdown-embed > .markdown-embed-title + .callout:last-child)
+) > .markdown-embed > .markdown-embed-title {
+  display: none !important;
+}
+
+main.content .transclusion.internal-embed.cl-callout-embed > .markdown-embed > .callout,
+body:not([data-cl-callout-types]) main.content .transclusion.internal-embed:is(
+  :has(> .markdown-embed > .callout:only-child),
+  :has(> .markdown-embed > .markdown-embed-title + .callout:last-child)
+) > .markdown-embed > .callout {
+  margin-block: 0 !important;
+}
+
+main.content .transclusion.internal-embed.cl-callout-embed > .markdown-embed-link,
+body:not([data-cl-callout-types]) main.content .transclusion.internal-embed:is(
+  :has(> .markdown-embed > .callout:only-child),
+  :has(> .markdown-embed > .markdown-embed-title + .callout:last-child)
+) > .markdown-embed-link {
+  display: none !important;
+}
+
+/* Clickable source titles on embedded callouts: indistinguishable at rest and in PDF/print */
+.callout > .callout-title > .callout-title-inner.cl-source-title-link,
+main.content .callout > .callout-title > .callout-title-inner.cl-source-title-link {
+  cursor: pointer;
+  color: var(--callout-title-color, var(--text-normal, inherit)) !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+  font-weight: inherit !important;
+  font-style: inherit !important;
+  letter-spacing: inherit !important;
+  text-decoration: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  background-image: none !important;
+  padding-inline-end: 0 !important;
+  opacity: 1;
+}
+
+@media screen {
+  .callout > .callout-title > .callout-title-inner.cl-source-title-link {
+    transition: opacity 140ms ease;
+  }
+
+  .callout > .callout-title > .callout-title-inner.cl-source-title-link:focus-visible,
+  main.content .callout > .callout-title > .callout-title-inner.cl-source-title-link:focus-visible {
+    outline: 1.5px solid var(--background-modifier-border-focus, var(--text-muted, currentColor));
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .callout > .callout-title > .callout-title-inner.cl-source-title-link:hover,
+  main.content .callout > .callout-title > .callout-title-inner.cl-source-title-link:hover {
+    color: var(--callout-title-color, var(--text-normal, inherit)) !important;
+    text-decoration: none !important;
+    opacity: 0.72;
+  }
+}
+
+/* Suppress stock Digital Garden tooltip while Callout Links preview is open */
+#tooltip-wrapper[data-cl-suppressed="true"] {
+  display: none !important;
+  opacity: 0 !important;
+}
+
+/* Lightweight callout hover preview tooltip */
+.cl-callout-tooltip {
+  position: fixed;
+  z-index: 1000;
+  max-width: min(560px, 90vw);
+  max-height: min(420px, 72vh);
+  overflow-y: auto;
+  padding: 10px 14px;
+  background: var(--background-primary, Canvas);
+  color: var(--text-normal, CanvasText);
+  border: 1px solid var(--background-modifier-border, rgba(125, 125, 125, 0.25));
+  border-radius: 8px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.22), 0 2px 8px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+}
+
+.cl-callout-tooltip .callout {
+  margin: 0 !important;
+}
+
+/* Print & PDF Export Hygiene */
+@media print {
+  .cl-callout-tooltip,
+  #tooltip-wrapper {
+    display: none !important;
+  }
+
+  main.content .callout[data-callout][id]:target {
+    animation: none !important;
+    outline: none !important;
+  }
+
+  .callout > .callout-title > .callout-title-inner.cl-source-title-link,
+  .callout > .callout-title > .callout-title-inner.cl-source-title-link:is(:hover, :focus-visible),
+  main.content .callout > .callout-title > .callout-title-inner.cl-source-title-link,
+  main.content .callout > .callout-title > .callout-title-inner.cl-source-title-link:is(:hover, :focus-visible) {
+    color: var(--callout-title-color, var(--text-normal, inherit)) !important;
+    font-family: inherit !important;
+    font-size: inherit !important;
+    font-weight: inherit !important;
+    font-style: inherit !important;
+    letter-spacing: inherit !important;
+    text-decoration: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    background-image: none !important;
+    padding-inline-end: 0 !important;
+    outline: none !important;
+    opacity: 1 !important;
+    transition: none !important;
+  }
+
+  .callout > .callout-title > .callout-title-inner.cl-source-title-link::after,
+  main.content .callout > .callout-title > .callout-title-inner.cl-source-title-link::after {
+    content: none !important;
+  }
+
+  html body.dg-print-clean main.content .callout > .callout-title > .callout-title-inner.cl-source-title-link,
+  html body.dg-print-clean main.content .callout > .callout-title > .callout-title-inner.cl-source-title-link:is(:hover, :focus-visible) {
+    color: var(--dg-print-element-ink, var(--dg-print-ink, #111)) !important;
+    text-decoration: none !important;
+    outline: none !important;
+    opacity: 1 !important;
+    transition: none !important;
+  }
+
+  html body.dg-print-clean.dg-print-theme-colors main.content .callout > .callout-title > .callout-title-inner.cl-source-title-link,
+  html body.dg-print-clean.dg-print-theme-colors main.content .callout > .callout-title > .callout-title-inner.cl-source-title-link:is(:hover, :focus-visible) {
+    color: var(--dg-print-theme-color, var(--dg-print-ink, #111)) !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main.content .callout[data-callout][id]:target {
+    animation: none;
+    outline: none;
+  }
+
+  .callout > .callout-title > .callout-title-inner.cl-source-title-link {
+    transition: none;
+  }
+}

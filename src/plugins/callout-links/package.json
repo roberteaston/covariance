@@ -1,0 +1,10 @@
+{
+  "name": "garden-plugin-callout-links",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Digital Garden plugin for Obsidian Callout Links parity.",
+  "scripts": {
+    "test": "node --test tests/*.test.cjs"
+  },
+  "license": "MIT"
+}
