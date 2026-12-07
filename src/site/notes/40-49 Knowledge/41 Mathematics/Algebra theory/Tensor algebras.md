@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/algebra-theory/tensor-algebras/","tags":["algebra_theory"],"updated":"2025-11-02T19:42:11-08:00","dg-note-properties":{"last updated":"2025-11-02T19:42:11-08:00","tags":["algebra_theory"],"related":["[[40-49 Knowledge/41 Mathematics/Algebra theory/Algebras]]","[[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric algebras]]","[[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric and alternating tensors]]","[[40-49 Knowledge/41 Mathematics/Algebra theory/Exterior algebras]]","[[40-49 Knowledge/41 Mathematics/Ring theory/Special types of rings/Graded rings]]"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/algebra-theory/tensor-algebras/","tags":["algebra_theory"],"updated":"2026-12-07T12:45:36-08:00","dg-note-properties":{"last updated":"2026-12-07T12:45:36-08:00","tags":["algebra_theory"],"related":["[[40-49 Knowledge/41 Mathematics/Algebra theory/Algebras]]","[[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric algebras]]","[[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric and alternating tensors]]","[[40-49 Knowledge/41 Mathematics/Algebra theory/Exterior algebras]]","[[40-49 Knowledge/41 Mathematics/Ring theory/Special types of rings/Graded rings]]"]}}
 ---
 
 ## Motivation
@@ -7,7 +7,7 @@
 
 Given a commutative ring $R$ and two $R$-modules $M$ and $N$, the $R$-module $M\otimes_R N$ satisfies a universal property that captures the idea of being able to multiply elements in $M$ with elements in $N$. In the special case $M=N$, the module $M\otimes_R M$ gives us a way to compute products of elements in $M$. It doesn't quite give us a ring structure on $M$, however, since it doesn't allow us to multiply together more than two elements in $M$.
 
-> [!question] Question
+> [!remark] Question
 > Can we amplify our tensor product construction to obtain a module with a full ring structure, capturing the desire of layering a multiplicative operation on the $R$-module $M$?
 
 Yes. Let's see how.
@@ -16,7 +16,7 @@ Yes. Let's see how.
 
 With the above motivation in mind, we are looking for a functor from the category of $R$-modules to the category of $R$-algebras that is "free" in the same sense as the free $R$-module construction on a set $S$; i.e., that is left adjoint to the corresponding forgetful functor.
 
-> [!summary] A universal property of the tensor algebra
+> [!theorem] A universal property of the tensor algebra
 > Let $U:R\textbf{-Alg}\to R\textbf{-Mod}$ be the forgetful functor from the category of $R$-algebras to the category of $R$-modules. Then there is functor $\mathcal{T}:R\textbf{-Mod}\to R\textbf{-Alg}$ together with a natural bijection
 > 
 > $$\tau_{M,A}:\operatorname{Hom}_{R\textbf{-Alg}}(\mathcal{T}(M),A)\xrightarrow{\sim} \operatorname{Hom}_{R\textbf{-Mod}}(M,U(A)).$$
@@ -34,7 +34,7 @@ Even without having seen the construction yet, such a property gives us a way to
 
 Since $M\otimes_R M$ captures the idea of multiplying two elements in $M$, the construction/definition below probably comes as no surprise.
 
-> [!note] Definition of tensor algebra
+> [!definition] Tensor algebra
 > Suppose $R$ is a commutative ring (with unity) and $M$ is an $R$-module. Set $\mathcal{T}^0(M)=R$ and for each positive integer $i$ define the **$i^{\text{th}}$ tensor power of $M$** to be the $R$-module
 > 
 > $$\mathcal{T}^i(M)=\underbrace{M\otimes_R M\otimes_R \cdots \otimes_R M}_{i\text{ times}}.$$

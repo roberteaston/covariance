@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/group-theory/basic-definitions-and-examples/groups/","tags":["group_theory"],"updated":"2026-12-02T14:29:40-08:00","dg-note-properties":{"last updated":"2026-12-02T14:29:40-08:00","tags":["group_theory"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/group-theory/basic-definitions-and-examples/groups/","tags":["group_theory"],"updated":"2026-12-06T18:38:37-08:00","dg-note-properties":{"last updated":"2026-12-06T18:38:37-08:00","tags":["group_theory"]}}
 ---
 
 > [!warning] Warning

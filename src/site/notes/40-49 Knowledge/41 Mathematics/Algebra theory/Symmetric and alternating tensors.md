@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/algebra-theory/symmetric-and-alternating-tensors/","tags":["algebra_theory"],"updated":"2025-11-04T13:45:57-08:00","dg-note-properties":{"last updated":"2025-11-04T13:45:57-08:00","tags":["algebra_theory"],"related":["[[40-49 Knowledge/41 Mathematics/Algebra theory/Algebras]]","[[40-49 Knowledge/41 Mathematics/Algebra theory/Tensor algebras]]","[[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric algebras]]","[[40-49 Knowledge/41 Mathematics/Algebra theory/Exterior algebras]]"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/algebra-theory/symmetric-and-alternating-tensors/","tags":["algebra_theory"],"updated":"2026-12-07T12:45:07-08:00","dg-note-properties":{"last updated":"2026-12-07T12:45:07-08:00","tags":["algebra_theory"],"related":["[[40-49 Knowledge/41 Mathematics/Algebra theory/Algebras]]","[[40-49 Knowledge/41 Mathematics/Algebra theory/Tensor algebras]]","[[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric algebras]]","[[40-49 Knowledge/41 Mathematics/Algebra theory/Exterior algebras]]"]}}
 ---
 
 ## An action of the symmetric group on $\mathcal{T}^k(M)$
@@ -17,7 +17,7 @@ For example,
 
 $$(1,\,3,\,2)\cdot (m_1\otimes m_2\otimes m_3) = m_2\otimes m_3\otimes m_1.$$
 
->[!note] Definition of symmetric and alternating tensors
+>[!definition] Symmetric and alternating tensors
 >Suppose $R$ is a commutative ring and $M$ is an $R$-module. An element $z\in \mathcal{T}^i(M)$ is called:
 >- a **symmetric** $i$-tensor if $\sigma z=z$ for all $\sigma \in S_i$
 >- an **alternating** $i$-tensor if $\sigma z=\operatorname{sign}(\sigma)z$ for all $\sigma\in S_i$.
@@ -53,7 +53,7 @@ $$\operatorname{Alt}(z)=i!\cdot z.$$
 
 From these observations, it is not too difficult to prove the following:
 
->[!summary] Proposition
+>[!proposition] An isomorphism
 >Suppose $R$ is a commutative ring and $M$ is an $R$-module. For each nonnegative integer $i$, if $i!$ is a unit in $R$ then there is an $R$-module isomorphism between $\mathcal{S}^i(M)$ (respectively, $\bigwedge^i (M)$) and the submodule of $\mathcal{T}^i(M)$ consisting of all symmetric $i$-tensors (respectively, alternating $i$-tensors).
 { #931c11}
 
