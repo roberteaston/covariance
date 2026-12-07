@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/algebra-theory/symmetric-algebras/","tags":["algebra_theory"],"updated":"2026-12-07T12:43:24-08:00","dg-note-properties":{"last updated":"2026-12-07T12:43:24-08:00","tags":["algebra_theory"],"related":["[[40-49 Knowledge/41 Mathematics/Algebra theory/Algebras]]","[[40-49 Knowledge/41 Mathematics/Algebra theory/Tensor algebras]]","[[40-49 Knowledge/41 Mathematics/Algebra theory/Exterior algebras]]","[[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric and alternating tensors]]","[[40-49 Knowledge/41 Mathematics/Ring theory/Special types of rings/Graded rings]]"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/algebra-theory/symmetric-algebras/","tags":["algebra_theory"],"updated":"2026-12-07T12:58:42-08:00","dg-note-properties":{"last updated":"2026-12-07T12:58:42-08:00","tags":["algebra_theory"],"related":["[[40-49 Knowledge/41 Mathematics/Algebra theory/Algebras]]","[[40-49 Knowledge/41 Mathematics/Algebra theory/Tensor algebras]]","[[40-49 Knowledge/41 Mathematics/Algebra theory/Exterior algebras]]","[[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric and alternating tensors]]","[[40-49 Knowledge/41 Mathematics/Ring theory/Special types of rings/Graded rings]]"]}}
 ---
 
 ## Motivation

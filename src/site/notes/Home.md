@@ -5,8 +5,8 @@
 ## Welcome to Covariance
 ---
 
-<p><span><div class="callout node-insert-event" data-callout="quote" data-callout-fold="" data-callout-metadata="" dir="auto"><div class="callout-title"><div class="callout-icon"><svg width="16" height="16"></svg></div><div class="callout-title-inner"><a class="internal-link" href="Maclane - Categories for the Working Mathematician.pdf#page=117" data-href="Maclane - Categories for the Working Mathematician.pdf#page=117" aria-label="Maclane - Categories for the Working Mathematician.pdf &gt; page=117" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Saunders Mac Lane</a> | <a class="internal-link" href="40-49 Knowledge/41 Mathematics/Category theory/Adjoints/Adjoints.md" data-href="40-49 Knowledge/41 Mathematics/Category theory/Adjoints/Adjoints.md" aria-label="40-49 Knowledge/41 Mathematics/Category theory/Adjoints/Adjoints.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Adjoints</a></div></div><div class="callout-content">
-<p dir="auto">...good general theory does not search for the maximum generality, but for the right generality.</p>
+<p><span><div class="callout node-insert-event" data-callout="quote" data-callout-fold="" data-callout-metadata="" dir="auto"><div class="callout-title"><div class="callout-icon"><svg width="16" height="16"></svg></div><div class="callout-title-inner">Everyone (probably) | <a class="internal-link" href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations.md" data-href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations.md" aria-label="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Natural transformations</a></div></div><div class="callout-content">
+<p dir="auto">A natural transformation is a morphism between functors.</p>
 </div></div></span></p>
 
 ## Recently updated notes
@@ -14,9 +14,9 @@
 
 | Note                                                                                                                      | Last Updated                 |
 | ------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
+| [[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric algebras\|Symmetric algebras]]                               | 12:58 PM - December 07, 2026 |
 | [[40-49 Knowledge/41 Mathematics/Algebra theory/Tensor algebras\|Tensor algebras]]                                     | 12:45 PM - December 07, 2026 |
 | [[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric and alternating tensors\|Symmetric and alternating tensors]] | 12:45 PM - December 07, 2026 |
-| [[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric algebras\|Symmetric algebras]]                               | 12:43 PM - December 07, 2026 |
 
 { .block-language-dataview}
 
@@ -31,7 +31,7 @@
 > | ------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
 > | [[40-49 Knowledge/41 Mathematics/Algebra theory/Algebras\|Algebras]]                                                   | 12:41 PM - December 07, 2026 |
 > | [[40-49 Knowledge/41 Mathematics/Algebra theory/Exterior algebras\|Exterior algebras]]                                 | 12:40 PM - December 07, 2026 |
-> | [[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric algebras\|Symmetric algebras]]                               | 12:43 PM - December 07, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric algebras\|Symmetric algebras]]                               | 12:58 PM - December 07, 2026 |
 > | [[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric and alternating tensors\|Symmetric and alternating tensors]] | 12:45 PM - December 07, 2026 |
 > | [[40-49 Knowledge/41 Mathematics/Algebra theory/Tensor algebras\|Tensor algebras]]                                     | 12:45 PM - December 07, 2026 |
 > 
