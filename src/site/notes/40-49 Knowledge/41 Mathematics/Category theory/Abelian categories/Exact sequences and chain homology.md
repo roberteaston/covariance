@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/abelian-categories/exact-sequences-and-chain-homology/","tags":["category_theory/abelian_categories"],"updated":"2025-03-31T12:35:59-07:00","dg-note-properties":{"last updated":"2025-03-31T12:35:59-07:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Abelian categories]]","[[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Additive categories]]","[[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Special morphisms]]","[[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Chain complexes]]"],"tags":["category_theory/abelian_categories"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/abelian-categories/exact-sequences-and-chain-homology/","tags":["category_theory/abelian_categories"],"updated":"2026-12-07T16:45:28-08:00","dg-note-properties":{"last updated":"2026-12-07T16:45:28-08:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Abelian categories]]","[[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Additive categories]]","[[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Special morphisms]]","[[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Chain complexes]]"],"tags":["category_theory/abelian_categories"]}}
 ---
 
 For each abelian category, $A$, we have defined another abelian category, $\operatorname{Ch}(A)$, whose objects are the chain complexes in $A$ and morphisms are the chain maps between such complexes. We also defined homology of such complexes, claiming it measures how close a complex is to being "exact" at each term.
@@ -11,7 +11,7 @@ In the category of $R$-modules, we have seen [[40-49 Knowledge/41 Mathematics/Mo
 
 We first need the following fact, which we should probably prove at some point:
 
-> [!summary] Factorization into monomorphism and epimorphism
+> [!proposition] Factorization into monomorphism and epimorphism
 > Let $A$ be an abelian category. Then every morphism $f$ has a factorization $f=me$ with $m$ a [[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Special morphisms#^676200\|monomorphism]] and $e$ an [[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Special morphisms#^205688\|epimorphism]]. Moreover,
 > 
 > $$m=\ker(\operatorname{coker}(f)),\quad e=\operatorname{coker}(\ker(f)).$$
@@ -20,7 +20,7 @@ We can thus define the (usual) **image** and **coimage** of $f=me:a\to b$ as
 
 $$m=\operatorname{im}(f),\quad e=\operatorname{coim}(f).$$
 
-> [!warning] Technical note
+> [!remark] Technical note
 > The image and coimage are only unique *up to isomorphism*, so the image of $f$ is really a subobject of $b$, while the coimage is a quotient object of $a$.
 
 ## Exact sequences
@@ -28,7 +28,7 @@ $$m=\operatorname{im}(f),\quad e=\operatorname{coim}(f).$$
 
 With images and coimages defined, we can talk about exact sequences:
 
-> [!note] Exact sequence in an abelian category
+> [!definition] Exact sequence in an abelian category
 > In an abelian category, a pair of composable morphisms
 > 
 > $$a\xrightarrow{f} b\xrightarrow{g} c$$
@@ -37,7 +37,7 @@ With images and coimages defined, we can talk about exact sequences:
 
 Here the symbol $\equiv$ indicates equivalence as subobjects (which are isomorphism classes of monomorphisms to a common object).
 
-> [!note] Short exact sequence in an abelian category
+> [!definition] Short exact sequence in an abelian category
 > In an abelian category, a diagram
 > 
 > $$0\to a\xrightarrow{f} b\xrightarrow{g} c\to 0$$
@@ -49,7 +49,7 @@ Here the symbol $\equiv$ indicates equivalence as subobjects (which are isomorph
 ## Exact functors
 ---
 
-> [!note] Definition of exact functor
+> [!definition] Exact functor
 > A functor $T:A\to B$ between abelian categories is **exact** when it preserves all finite limits and colimits.
 
 In particular, an exact functor preserves kernels and cokernels:
@@ -71,7 +71,7 @@ The quotient object, $H_n :=\ker(\partial_n)/\operatorname{im}(\partial_{n+1}),$
 
 We note that the kernels, images and homologies are all functorial:
 
-> [!summary] Chain morphisms respect boundaries, cycles, and homology
+> [!proposition] Chain morphisms respect boundaries, cycles and homology
 > Suppose $f:X_{\bullet}\to Y_{\bullet}$ is a chain map. Then for every index $n\in {\bf Z}$ the map $f_n:X_n\to Y_n$ restricts to morphisms
 > 
 > $$f_n\mid_{\ker(\partial_n^x)}:\ker(\partial_n^X)\to \ker(\partial_n^Y)$$
@@ -101,7 +101,7 @@ By the same logic used to prove that $f_n$ restricts to a morphism between image
 
 This is how we obtain the morphism $H_n(f)$ in the above fact.
 
-> [!info] Easier than it looks
+> [!remark] Easier than it looks
 > Despite all of the names of the various objects and maps, every map above is essentially either $f_n$, or projection onto a quotient. For example, the homology morphism $H_n(f)$ maps each coset $x+\operatorname{im}(\partial_{n+1}^X)$ to the coset $f_n(x)+\operatorname{im}(\partial_{n+1}^Y)$. The above diagrams are just a formal way of verifying this map is a well-defined morphism. (They also outline a strategy to produce such morphisms even in categories in which the objects are not sets.)
 
 

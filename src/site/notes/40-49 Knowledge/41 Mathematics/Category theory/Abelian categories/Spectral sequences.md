@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/abelian-categories/spectral-sequences/","tags":["category_theory/abelian_categories"],"updated":"2025-03-31T12:37:13-07:00","dg-note-properties":{"last updated":"2025-03-31T12:37:13-07:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Abelian categories]]","[[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Additive categories]]","[[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Chain complexes]]","[[40-49 Knowledge/41 Mathematics/Module theory/Exact sequences/Exact Sequences II - Exact Sequences]]"],"tags":["category_theory/abelian_categories"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/abelian-categories/spectral-sequences/","tags":["category_theory/abelian_categories"],"updated":"2026-12-07T16:46:48-08:00","dg-note-properties":{"last updated":"2026-12-07T16:46:48-08:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Abelian categories]]","[[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Additive categories]]","[[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Chain complexes]]","[[40-49 Knowledge/41 Mathematics/Module theory/Exact sequences/Exact Sequences II - Exact Sequences]]"],"tags":["category_theory/abelian_categories"]}}
 ---
 
-> [!warning] Caution
+> [!remark] Caution
 > This is very much a work in progress. It will likely need to go through many iterations, be broken into separate parts, etc. Read at your own risk!
 ## Some background
 ---
@@ -56,7 +56,7 @@ $$Gr^{p,q} = F^{p+1}(H^{p+q})/F^p(H^{p+q}).$$
 
 Although it might seem odd that we've chosen to write the bigrading this one, it's for historical reasons. The degree $p$ is called the **filtration degree**, while the degree $q$ is called the **complementary degree**.
 
-> [!note] First definition of spectral sequence
+> [!definition] Spectral sequence (Ver. 1)
 > A **(first quadrant, cohomological) spectral sequence** is a sequence of differential bigraded objects (say, vector spaces) $E_r^{p,q}$ with differentials $d_r:E_r^{p,q}\to E_r^{p+r, q-r+1}$ satisfying $d_r\circ d_r = 0$, together with isomorphisms $E_{r+1}^{p,q}\simeq H(E_r^{p,q},d_r)$, for every $r\geq 0$.
 
 We sometimes call $E_r^{\bullet,\bullet}$ the **$r^{\text{th}}$-page** of the spectral sequence. Also, the above type of spectral sequence is sometimes called a spectral sequence with **upward orientation**, since the arrows in $E_0^{\bullet,\bullet}$ point upward. There is an analogous definition of a spectral sequence with **rightward orientation**, which we'll see in examples below.
@@ -65,7 +65,7 @@ We sometimes call $E_r^{\bullet,\bullet}$ the **$r^{\text{th}}$-page** of the sp
 
 Notice that for any fixed coordinate $(p,q)$, for $r$ large enough the differentials into and out of $E_r^{p,q}$ become trivial. (In fact, we just need $r>\max\{p,q+1\}$). Once this happens, we say the spectral sequence has **stabilized** in that coordinate and denote that final object (vector space) by $E_{\infty}^{p,q}$.
 
-> [!note] Definition of convergence for a spectral sequence
+> [!definition] Convergence for a spectral sequence
 > A spectral sequence $\{(E_r^{\bullet,\bullet},d_r)\}_{r\geq 0}$ is said to **converge** to a graded object (vector space) $H^{\bullet}$ if there is a filtration $F^{\bullet}$ for $H^{\bullet}$ together with isomorphisms
 > 
 > $$E_{\infty}^{p,q}\simeq Gr^{p,q}(F^{\bullet}).$$
@@ -139,7 +139,7 @@ Suppose $F:\mathcal{A}\to\mathcal{B}$ and $G:\mathcal{B}\to \mathcal{C}$ are two
 
 It makes sense to ask how the right derived functor of the composition $G\circ F$ relates to the composition of the right derived functors $RG$ and $RF$. Here's the theorem:
 
-> [!summary] Grothendieck's spectral sequence
+> [!theorem] Grothendieck's spectral sequence
 > For each object $A\in \mathcal{A}$ there is a spectral sequence $E_r^{\bullet,\bullet}$ with
 > 
 > $$E_2^{p,q}=({\rm R}^pG\circ {\rm R}^q F)(A)$$

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/abelian-categories/ab-categories/","tags":["category_theory/abelian_categories"],"updated":"2025-12-01T06:51:57-08:00","dg-note-properties":{"last updated":"2025-12-01T06:51:57-08:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Additive categories]]","[[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Abelian categories]]"],"tags":["category_theory/abelian_categories"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/abelian-categories/ab-categories/","tags":["category_theory/abelian_categories"],"updated":"2026-12-07T16:38:03-08:00","dg-note-properties":{"last updated":"2026-12-07T16:38:03-08:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Additive categories]]","[[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Abelian categories]]"],"tags":["category_theory/abelian_categories"]}}
 ---
 
 > [!quote] [Wikipedia](https://en.wikipedia.org/wiki/Preadditive_category)
@@ -18,7 +18,7 @@ Why have I cryptically written "... a (natural) structure ..." in each of the ab
 
 Rather than make this precise in full generality, let's focus on the examples of the categories $\textbf{Ab}$ and $R\textbf{-Mod}$, in which the hom-sets have a (natural) structure of abelian groups.
 
-> [!note] Definition of an ${\bf Ab}$-category
+> [!definition] ${\bf Ab}$-category
 > A **$\textbf{Ab}$-category** (also called an **preadditive category**) is a category $A$ in which each hom-set $\operatorname{Hom}_A(a,b)$ has the structure of an abelian group, in such a way that composition is bilinear. In other words, for morphisms $f,f':a\to b$ and $g,g':b\to c$ we have
 > 
 > $$(g+g')\circ (f+f')=g\circ f+g\circ f'+g'\circ f+g'\circ f'.$$
@@ -55,7 +55,7 @@ Because of this definition, an ${\bf Ab}$-category is sometimes called a categor
 
 If we are dealing with ${\bf Ab}$-categories, we will probably want to restrict our functors to those that respect addition of morphisms:
 
-> [!note] Definition of additive functors
+> [!definition] Additive functors
 > If $A$ and $B$ are ${\bf Ab}$-categories, a functor $T:A\to B$ is said to be **additive** when every function $T:\operatorname{Hom}_A(a,a')\to \operatorname{Hom}_B(T(a),T(a'))$ is a group morphism; i.e., when $T(f+f')=T(f)+T(f')$ for all parallel morphisms $f,f'$.
 
 When talking about functors between ${\bf Ab}$-categories, we will always assume we mean additive functors.

@@ -5,18 +5,18 @@
 ## Welcome to Covariance
 ---
 
-<p><span><div class="callout node-insert-event" data-callout="quote" data-callout-fold="" data-callout-metadata="" dir="auto"><div class="callout-title"><div class="callout-icon"><svg width="16" height="16"></svg></div><div class="callout-title-inner">Everyone (probably) | <a class="internal-link" href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations.md" data-href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations.md" aria-label="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Natural transformations</a></div></div><div class="callout-content">
-<p dir="auto">A natural transformation is a morphism between functors.</p>
+<p><span><div class="callout node-insert-event" data-callout="quote" data-callout-fold="" data-callout-metadata="" dir="auto"><div class="callout-title"><div class="callout-icon"><svg width="16" height="16"></svg></div><div class="callout-title-inner">Everyone | <a class="internal-link" href="40-49 Knowledge/41 Mathematics/Module theory/Basic definitions and examples/Modules.md" data-href="40-49 Knowledge/41 Mathematics/Module theory/Basic definitions and examples/Modules.md" aria-label="40-49 Knowledge/41 Mathematics/Module theory/Basic definitions and examples/Modules.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Modules</a></div></div><div class="callout-content">
+<p dir="auto">A module is just a vector space over a ring.</p>
 </div></div></span></p>
 
 ## Recently updated notes
 ---
 
-| Note                                                                                                                      | Last Updated                 |
-| ------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
-| [[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric algebras\|Symmetric algebras]]                               | 12:58 PM - December 07, 2026 |
-| [[40-49 Knowledge/41 Mathematics/Algebra theory/Tensor algebras\|Tensor algebras]]                                     | 12:45 PM - December 07, 2026 |
-| [[40-49 Knowledge/41 Mathematics/Algebra theory/Symmetric and alternating tensors\|Symmetric and alternating tensors]] | 12:45 PM - December 07, 2026 |
+| Note                                                                                                                                            | Last Updated                |
+| ----------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
+| [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/The Salamander Lemma\|The Salamander Lemma]]                             | 4:53 PM - December 07, 2026 |
+| [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Spectral sequences\|Spectral sequences]]                                 | 4:46 PM - December 07, 2026 |
+| [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Exact sequences and chain homology\|Exact sequences and chain homology]] | 4:45 PM - December 07, 2026 |
 
 { .block-language-dataview}
 
@@ -38,40 +38,40 @@
 { .block-language-dataview}
 
 > [!summary]- Algebraic geometry
->  | Note                                                                                                                              | Last Updated             |
-> | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------ |
-> | [[40-49 Knowledge/41 Mathematics/Algebraic geometry/Examples of classical conic duality\|Examples of classical conic duality]] | 7:24 AM - March 31, 2025 |
+>  | Note                                                                                                                              | Last Updated                |
+> | --------------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
+> | [[40-49 Knowledge/41 Mathematics/Algebraic geometry/Examples of classical conic duality\|Examples of classical conic duality]] | 4:36 PM - December 07, 2026 |
 > 
 { .block-language-dataview}
 
 > [!summary]- Category theory
->  | Note                                                                                                                                                                                                          | Last Updated                  |
-> | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Ab-categories\|Ab-categories]]                                                                                                         | 6:51 AM - December 01, 2025   |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Abelian categories\|Abelian categories]]                                                                                               | 6:55 AM - December 01, 2025   |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Additive categories\|Additive categories]]                                                                                             | 6:53 AM - December 01, 2025   |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Adjoints/Adjoints\|Adjoints]]                                                                                                                             | 5:05 PM - December 01, 2026   |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Categories\|Categories]]                                                                                                                 | 1:27 PM - December 02, 2026   |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Chain complexes\|Chain complexes]]                                                                                                     | 12:34 PM - March 31, 2025     |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Diagram chases without elements\|Diagram chases without elements]]                                                                     | 7:26 PM - November 23, 2024   |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Diagram lemmas\|Diagram lemmas]]                                                                                                       | 12:34 PM - March 31, 2025     |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Double complexes and mural maps\|Double complexes and mural maps]]                                                                     | 12:51 PM - September 28, 2026 |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Exact sequences and chain homology\|Exact sequences and chain homology]]                                                               | 12:35 PM - March 31, 2025     |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Adjoints/Examples of adjoints\|Examples of adjoints]]                                                                                                     | 9:00 PM - October 07, 2025    |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functor categories\|Functor categories]]                                                                                                 | 8:42 PM - October 07, 2025    |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors\|Functors]]                                                                                                                     | 8:12 PM - October 07, 2025    |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Categorification/Horizontal categorification\|Horizontal categorification]]                                                                               | 12:36 PM - October 13, 2026   |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Kan extensions/Kan extensions\|Kan extensions]]                                                                                                           | 11:12 AM - November 24, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations\|Natural transformations]]                                                                                       | 8:38 PM - October 07, 2025    |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Adjoints/Properties of adjoints\|Properties of adjoints]]                                                                                                 | 12:39 PM - March 31, 2025     |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Special morphisms\|Special morphisms]]                                                                                                   | 2:21 PM - November 18, 2025   |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Spectral sequences\|Spectral sequences]]                                                                                               | 12:37 PM - March 31, 2025     |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/The Salamander Lemma\|The Salamander Lemma]]                                                                                           | 3:38 PM - December 09, 2025   |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal arrows and elements\|Universal arrows and elements]]                                                                       | 12:48 PM - March 31, 2025     |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties I - Inspiring Examples\|Universal Properties I - Inspiring Examples]]                                           | 7:56 PM - October 07, 2025    |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties II - Commutative diagrams, cones and limits\|Universal Properties II - Commutative diagrams, cones and limits]] | 3:08 PM - August 06, 2025     |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties III - Yoneda's Lemma\|Universal Properties III - Yoneda's Lemma]]                                               | 7:58 AM - December 02, 2026   |
-> | [[40-49 Knowledge/41 Mathematics/Category theory/Categorification/Vertical categorification\|Vertical categorification]]                                                                                   | 12:40 PM - October 13, 2026   |
+>  | Note                                                                                                                                                                                                          | Last Updated                 |
+> | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Ab-categories\|Ab-categories]]                                                                                                         | 4:38 PM - December 07, 2026  |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Abelian categories\|Abelian categories]]                                                                                               | 4:39 PM - December 07, 2026  |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Additive categories\|Additive categories]]                                                                                             | 4:40 PM - December 07, 2026  |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Adjoints/Adjoints\|Adjoints]]                                                                                                                             | 5:05 PM - December 01, 2026  |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Categories\|Categories]]                                                                                                                 | 1:27 PM - December 02, 2026  |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Chain complexes\|Chain complexes]]                                                                                                     | 4:41 PM - December 07, 2026  |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Diagram chases without elements\|Diagram chases without elements]]                                                                     | 7:26 PM - November 23, 2024  |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Diagram lemmas\|Diagram lemmas]]                                                                                                       | 4:43 PM - December 07, 2026  |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Double complexes and mural maps\|Double complexes and mural maps]]                                                                     | 4:43 PM - December 07, 2026  |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Exact sequences and chain homology\|Exact sequences and chain homology]]                                                               | 4:45 PM - December 07, 2026  |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Adjoints/Examples of adjoints\|Examples of adjoints]]                                                                                                     | 9:00 PM - October 07, 2025   |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functor categories\|Functor categories]]                                                                                                 | 8:42 PM - October 07, 2025   |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors\|Functors]]                                                                                                                     | 8:12 PM - October 07, 2025   |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Categorification/Horizontal categorification\|Horizontal categorification]]                                                                               | 12:36 PM - October 13, 2026  |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Kan extensions/Kan extensions\|Kan extensions]]                                                                                                           | 11:12 AM - November 24, 2025 |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations\|Natural transformations]]                                                                                       | 8:38 PM - October 07, 2025   |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Adjoints/Properties of adjoints\|Properties of adjoints]]                                                                                                 | 12:39 PM - March 31, 2025    |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Special morphisms\|Special morphisms]]                                                                                                   | 2:21 PM - November 18, 2025  |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/Spectral sequences\|Spectral sequences]]                                                                                               | 4:46 PM - December 07, 2026  |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Abelian categories/The Salamander Lemma\|The Salamander Lemma]]                                                                                           | 4:53 PM - December 07, 2026  |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal arrows and elements\|Universal arrows and elements]]                                                                       | 12:48 PM - March 31, 2025    |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties I - Inspiring Examples\|Universal Properties I - Inspiring Examples]]                                           | 7:56 PM - October 07, 2025   |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties II - Commutative diagrams, cones and limits\|Universal Properties II - Commutative diagrams, cones and limits]] | 3:08 PM - August 06, 2025    |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties III - Yoneda's Lemma\|Universal Properties III - Yoneda's Lemma]]                                               | 7:58 AM - December 02, 2026  |
+> | [[40-49 Knowledge/41 Mathematics/Category theory/Categorification/Vertical categorification\|Vertical categorification]]                                                                                   | 12:40 PM - October 13, 2026  |
 > 
 { .block-language-dataview}
 
