@@ -1,11 +1,11 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/basic-structures/special-morphisms/","tags":["category_theory"],"updated":"2025-11-18T14:21:45-08:00","dg-note-properties":{"last updated":"2025-11-18T14:21:45-08:00","tags":["category_theory"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/basic-structures/special-morphisms/","tags":["category_theory"],"updated":"2026-12-08T15:24:04-08:00","dg-note-properties":{"last updated":"2026-12-08T15:24:04-08:00","tags":["category_theory"]}}
 ---
 
 ## Monomorphisms
 ---
 
->[!note] Definition of monomorphism
+>[!definition] Monomorphism
 >A morphism $f:X\to Y$ in a category $C$ is called a **monomorphism** (or **monic**) if it is *left cancellable*; i.e., if for every pair of morphisms $g_1, g_2:W\to X$ with $fg_1=fg_2$ one has $g_1=g_2$.
 { #676200}
 
@@ -26,7 +26,7 @@ In a concrete category, every morphism whose underlying set map is injective is 
 ---
 
 
->[!note] Definition of epimorphism
+>[!definition] Epimorphism
 >A morphism $f:X\to Y$ in a category $C$ is called an **epimorphism** (or **epi**) if it is *right cancellable*; i.e., if for every pair of morphisms $g_1, g_2:Y\to Z$ with $g_1f=g_2f$ one has $g_1=g_2$.
 { #205688}
 
@@ -56,7 +56,7 @@ However, there are familiar concrete categories in which there exist non-surject
 ## Bimorphisms and isomorphisms
 ---
 
->[!note] Definition of bimorphism and isomorphism
+>[!definition] Bimorphism and isomorphism
 >A morphism $f:X\to Y$ is called:
 >- a **bimorphism** if is is both a monomorphism and an epimorphism;
 >- an **isomorphism** if there is a morphism $g:Y\to X$ such that $gf=1_X$ and $fg=1_Y$. When such a morphism $g$ exists it is unique and is called the **inverse** of $f$.

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/kan-extensions/kan-extensions/","tags":["category_theory"],"updated":"2025-11-24T11:12:27-08:00","dg-note-properties":{"last updated":"2025-11-24T11:12:27-08:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Adjoints/Adjoints]]","[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties III - Yoneda's Lemma]]","[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties II - Commutative diagrams, cones and limits]]"],"tags":["category_theory"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/kan-extensions/kan-extensions/","tags":["category_theory"],"updated":"2026-12-08T15:25:43-08:00","dg-note-properties":{"last updated":"2026-12-08T15:25:43-08:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Adjoints/Adjoints]]","[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties III - Yoneda's Lemma]]","[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties II - Commutative diagrams, cones and limits]]"],"tags":["category_theory"]}}
 ---
 
 > [!quote] [[Maclane - Categories for the Working Mathematician.pdf#page=66\|Saunders Mac Lane]]
@@ -41,7 +41,7 @@ You can now verify that we have indeed defined a functor $F:A^C\to {\bf Set}$. W
 ## Definition of Kan extension
 ---
 
-> [!note] Definition of left Kan extension
+> [!definition] Left Kan extension
 > Suppose the functor $F:A^C\to {\bf Set}$ described above is representable, i.e., there exists an object $L\in A^C$ together with a natural isomorphism $\tau:\operatorname{Hom}_{A^C}(L,-)\overset{\sim}\Rightarrow F$.
 > 
 > By Yoneda's Lemma, the object $L$ is then unique up to unique isomorphism. It is called the **left Kan extension of $T$ along $K$**, and is denoted $\operatorname{Lan}_K(T)$ (or sometimes simply ${}_KT$).
@@ -57,7 +57,7 @@ $$\eta_S:\operatorname{Hom}_{A^C}(S,\operatorname{Ran}_K(T))\xrightarrow{\sim}\o
 
 In both cases, the above bijections should look very similar to adjoint relationships, and indeed we'll see that: 1) adjoints are a special case of Kan extensions; and 2) if the left Kan extension along $K$ of every functor $T$ exists, then we do indeed have a functor $\operatorname{Lan}_K(-):A^M\to A^C$ that is left adjoint to the "restriction" functor $-\circ K:A^C\to A^M$ (and similarly for the right Kan extension).
 
-> [!info] Local versus Global
+> [!remark] Local versus Global
 > The definition given above is sometimes called a **local** Kan extension, while the functor $\operatorname{Lan}_K:A^C\to A^M$ that is left adjoint to the restriction functor $-\circ K:A^C\to A^M$ is called the **global** Kan extension.
 
 ## Examples of Kan extensions
@@ -84,12 +84,12 @@ So, for every object $s\in C$ the set $\operatorname{Hom}_C(l,s)$ is a singleton
 
 One can fairly easily show that the converse is true, namely that if $C$ has an initial object then the left Kan extension of $i_C:{\bf 0}\to C$ along $z:{\bf 0}\to {\bf 1}$ exists (and is the functor $L:{\bf 1}\to C$ corresponding to that initial object). Thus, we have the following:
 
-> [!summary] Initial objects as left Kan extensions
+> [!proposition] Initial objects as left Kan extensions
 > A category $C$ has an initial object if and only if the left Kan extension of $i_C:{\bf 0}\to C$ along $z:{\bf 0}\to {\bf 1}$ exists.
 
 Dually, a similar argument proves:
 
-> [!summary] Terminal objects as right Kan extensions
+> [!proposition] Terminal objects as right Kan extensions
 > A category $C$ has a terminal object if and only if the right Kan extension of $i_C:{\bf 0}\to C$ along $z:{\bf 0}\to {\bf 1}$ exists.
 
 ---
@@ -100,12 +100,12 @@ Somewhat curiously, we can also realize initial objects as *right* Kan extension
 
 One can then show the following:
 
-> [!summary] Initial objects as right Kan extensions
+> [!proposition] Initial objects as right Kan extensions
 > A category $C$ has an initial object if and only if the right Kan extension of the identity functor $I_C:C\to C$ along the terminal functor $t_C:C\to {\bf 1}$ exists.
 
 The proof of the above statement is slightly less straightforward than the previous argument, but is not terribly difficult (and also follows as a special case of the next type of example). And analogously, we have the dual result:
 
-> [!summary] Terminal objects as left Kan extensions
+> [!proposition] Terminal objects as left Kan extensions
 > A category $C$ has a terminal object if and only if the left Kan extension of the identity functor $I_C:C\to C$ along the terminal functor $t_C:C\to {\bf 1}$ exists.
 
 
@@ -127,12 +127,12 @@ Once again, the functors $L$ and $S$ correspond to objects $l$ and $s$ in $D$, a
 
 It's not hard to prove that the converse is also true, and so we have the following:
 
-> [!summary] Colimits as left Kan extensions
+> [!proposition] Colimits as left Kan extensions
 > The left Kan extension of a functor $F:C\to D$ along the terminal functor $t_C:C\to {\bf 1}$ gives a colimit of $F$, and conversely.
 
 Dually, we also have the following result:
 
-> [!summary] Limits as right Kan extensions
+> [!proposition] Limits as right Kan extensions
 > The right Kan extension of a functor $F:C\to D$ along the terminal functor $t_C:C\to {\bf 1}$ gives a limit of $F$, and conversely.
 
 ---
@@ -153,10 +153,10 @@ Under this bijection, the identity natural transformation on $G$ corresponds to 
 
 This situation should feel suspiciously similar. It looks like  might be some type of adjoint functor! Indeed, one can prove the following:
 
-> [!summary] Adjoints as Kan extensions  
+> [!proposition] Adjoints as Kan extensions  
 > A left (respectively, right) Kan extension of the identity functor  along the functor  is exactly a functor  that is right (respectively, left) adjoint to .
 
-> [!warning] Left versus right  
+> [!remark] Left versus right  
 > There is _not_ a typo in the above result. The left Kan extension corresponds to a right adjoint, and a right Kan extension corresponds to a left adjoint. Definitely inconvenient for human memory!
 
 If you're interested in the details of this proof (and a lot more about Kan extensions), definitely check out Chapter X in Mac Lane's _Categories for the Working Mathematician_.

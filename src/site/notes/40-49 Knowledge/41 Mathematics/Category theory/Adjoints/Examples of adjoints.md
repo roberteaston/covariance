@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/adjoints/examples-of-adjoints/","tags":["category_theory"],"updated":"2025-10-07T21:00:09-07:00","dg-note-properties":{"last updated":"2025-10-07T21:00:09-07:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Adjoints/Adjoints]]","[[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors]]"],"tags":["category_theory"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/adjoints/examples-of-adjoints/","tags":["category_theory"],"updated":"2026-12-08T15:20:05-08:00","dg-note-properties":{"last updated":"2026-12-08T15:20:05-08:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Adjoints/Adjoints]]","[[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors]]"],"tags":["category_theory"]}}
 ---
 
 ## Left adjoints of forgetful functors
@@ -50,7 +50,7 @@ For $U:R\text{-{\bf Mod}}\to \textbf{Ab}$, a left adjoint is the [[40-49 Knowled
 For $U:R\text{-{\bf Alg}}\to R\textbf{-Mod}$, a left adjoint is the [[40-49 Knowledge/41 Mathematics/Algebra theory/Tensor algebras\|tensor algebra]] functor $M\mapsto \mathcal{T}(M)$. The unit of the adjunction is the "insertion of generators" $M\hookrightarrow \mathcal{T}(M)$.
 
 
-> [!warning] Not every forgetful functor has a left adjoint!
+> [!remark] Not every forgetful functor has a left adjoint!
 > It is tempting to think that the "free" construction can be extended to any category, or at least any category with a (forgetful) functor to $\textbf{Set}$. Sadly, this is not always true. Probably the most famous example of this is the forgetful functor $U:\mathbf{Field}\to \mathbf{Set}$. Intuitively, this is because morphisms from fields are very restrictive, in that they are always injective (and can only map to other fields of the same characteristic). Can you turn this intuitive idea into a proof (say, by contradiction) that there does not exist a functor that is a left adjoint to the forgetful functor $U:\mathbf{Field}\to \mathbf{Set}$?
 
 

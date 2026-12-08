@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/basic-structures/functors/","tags":["category_theory","quotes"],"updated":"2025-10-07T20:12:58-07:00","dg-note-properties":{"references":["[[Maclane - Categories for the Working Mathematician.pdf#page=23|Categories for the Working Mathematician]]","[[Riehl - Category Theory in Context.pdf#page=31|Category Theory in Context]]"],"last updated":"2025-10-07T20:12:58-07:00","related":[],"tags":["category_theory","quotes"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/basic-structures/functors/","tags":["category_theory","quotes"],"updated":"2026-12-08T15:22:34-08:00","dg-note-properties":{"references":["[[Maclane - Categories for the Working Mathematician.pdf#page=23|Categories for the Working Mathematician]]","[[Riehl - Category Theory in Context.pdf#page=31|Category Theory in Context]]"],"last updated":"2026-12-08T15:22:34-08:00","related":[],"tags":["category_theory","quotes"]}}
 ---
 
 > [!quote] [[Vakil - The Rising Sea.pdf#page=25\|Brian Conrad]]
@@ -9,7 +9,7 @@
 
 Maps between categories are called *functors*. Briefly, a functor between categories consists of maps of objects and arrows that preserve the categorical structure. In more detail:
 
->[!note] Definition of functor
+>[!definition] Functor
 >Suppose $C$ and $D$ are categories. A **functor** $F:C\to D$ consists of the following data:
 >- For each object $c\in C$, an object $F(c)\in D$
 >- For each arrow $f:c\to c'$ in $C$, an arrow $F(f): F(c)\to F(c')$ in $D$
@@ -24,7 +24,7 @@ The second property above is sometimes called **functoriality**.
 
 You might wonder why functors between categories aren't simply called morphisms or arrows. Two reasons: 1) the name "functor" is too cool to lose; and 2) the existence of [[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations\|natural transformations]] places functors into a position outside of conventional categorical structure. (More on this later!)
 
-> [!question] Covariant? Contravariant?
+> [!remark] Covariant? Contravariant?
 > You may run across the terms "covariant functor" or "contravariant functor." Both are holdovers from the early days of category theory, when the foundations were still being established. Back then, many of the inspiring examples in algebraic geometry and algebraic topology involved functor-like maps that reversed the directions of arrows. We will even see examples of this in both module theory (see [[40-49 Knowledge/41 Mathematics/Module theory/Exact sequences/Exact Sequences IV - Exact Sequences and Functors#The hom-in functor and injective modules\|here]]) and category theory (see [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties III - Yoneda's Lemma\|Universal Properties III - Yoneda's Lemma]]). In other words, we'll see maps between categories that send an arrow $f:c_1\to c_2$ in $C$ to an arrow $F(f):F(c_2)\to F(c_1)$ in $D$. Notice that the direction of the arrow is being reversed.
 > 
 > Since such maps between categories arose naturally and behaved well in all other respects, they were called originally called **contravariant functors**. By contrast, our usual (direction-preserving) maps were called **covariant functors**.^[Hence the origin for the name of this wiki!] Note that a contravariant functor "reverses" composition, i.e., satisfies $F(f\circ g)=F(g)\circ F(g)$.
@@ -61,7 +61,7 @@ Below are some other common forgetful functors:
 - $U:{\bf Top}\to {\bf Set}$
 - $U:{\bf Field}\to {\bf Ring}$
 
-> [!question] What purpose could forgetting possibly serve?
+> [!remark] What purpose could forgetting possibly serve?
 > A fair question. For now the answer is simply "Let's wait and see." Soon we will see that many (all?) constructions and "[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties I - Inspiring Examples\|universal properties]]" depend crucially on the category in which one is working. As such, being able to be incredibly specific about which category is being considered will often prove critically important.
 
 ### Remember me not

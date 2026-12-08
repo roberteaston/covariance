@@ -1,13 +1,13 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/adjoints/properties-of-adjoints/","tags":["category_theory"],"updated":"2025-03-31T12:39:37-07:00","dg-note-properties":{"last updated":"2025-03-31T12:39:37-07:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Adjoints/Adjoints]]","[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties II - Commutative diagrams, cones and limits]]"],"tags":["category_theory"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/adjoints/properties-of-adjoints/","tags":["category_theory"],"updated":"2026-12-08T15:20:25-08:00","dg-note-properties":{"last updated":"2026-12-08T15:20:25-08:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Adjoints/Adjoints]]","[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties II - Commutative diagrams, cones and limits]]"],"tags":["category_theory"]}}
 ---
 
 We list the following two properties of adjoints without proof.
 
->[!summary] Uniqueness of adjoints
+>[!proposition] Uniqueness of adjoints
 >Any two right adjoints of a given functor $F:C\to D$ are naturally isomorphic, as are any two left adjoints of a functor $G:D\to C$.
 
->[!summary] Adjoints and (co)limits
+>[!proposition] Adjoints and (co)limits
 >Suppose $F:C\to D$ is a functor and $T:J\to C$ is a diagram of shape $J$ in $C.$
 >
 >If $F$ is a left adjoint (of some functor $G:D\to C$) and if the diagram $T$ has a colimiting cone $\tau:T\Rightarrow c$ in $C$, then $FT$ has the colimiting cone $F\tau:F(c)\Rightarrow FT$ in $D$.

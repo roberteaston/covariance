@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/adjoints/adjoints/","tags":["category_theory","quotes"],"updated":"2026-12-01T17:05:19-08:00","dg-note-properties":{"last updated":"2026-12-01T17:05:19-08:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors]]","[[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations]]","[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties II - Commutative diagrams, cones and limits]]","[[40-49 Knowledge/41 Mathematics/Module theory/Constructions on modules/Free modules]]"],"tags":["category_theory","quotes"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/adjoints/adjoints/","tags":["category_theory","quotes"],"updated":"2026-12-08T15:19:52-08:00","dg-note-properties":{"last updated":"2026-12-08T15:19:52-08:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors]]","[[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations]]","[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties II - Commutative diagrams, cones and limits]]","[[40-49 Knowledge/41 Mathematics/Module theory/Constructions on modules/Free modules]]"],"tags":["category_theory","quotes"]}}
 ---
 
 > [!quote] [[Maclane - Categories for the Working Mathematician.pdf#page=117\|Saunders Mac Lane]]
@@ -53,7 +53,7 @@ Inverse functors and isomorphic functors certainly satisfy this condition, but p
 
 There a several equivalent definitions, but we'll give the one that most resembles the situations we've seen:
 
->[!note] Definition of an adjunction
+>[!definition] Adjunction
 >Suppose $C$ and $D$ are categories. An **adjunction** from $C$ to $D$ is a triple $\langle F, G, \tau\rangle:C\rightharpoonup D$ where $F$ and $G$ are functors in opposite directions between categories $C$ and $D$
 >
 >$$F:C\rightleftarrows D:G$$
@@ -78,7 +78,7 @@ Similarly, naturality in $d$ is the requirement that for every arrow $g:d\to d'$
 
 In short, the bijections in $\tau$ should be compatible with arrow composition.
 
-> [!note] Aside
+> [!remark] Aside
 > The description of an adjunction can be rephrased in an equivalent way in which $\tau$ becomes a bona fide natural isomorphism between two functors.
 
 
@@ -97,7 +97,7 @@ We call $\eta$ the **unit** of the adjunction. This situation is visualized belo
 
 This unit $\eta:I_C\Rightarrow GF$ is the weakening of the natural isomorphism $GF\simeq I_C$ in [[40-49 Knowledge/41 Mathematics/Category theory/Adjoints/Adjoints#Special Case 2 Equivalences of categories\|Case 2]], above.
 
-> [!warning] A warning about the unit
+> [!remark] A warning about the unit
 > The image above might suggest that $\eta_c$ is simply $G(1_{F(c)})$, but this is not the case. By functoriality we always have $G(1_{F(c)})=1_{GF(c)}$, i.e., it's simply the identity arrow on $GF(c)$. On the other hand, the unit is an arrow $c\to GF(c)$, and as we'll see in our examples below, it is often very far from an identity arrow.
 
 Similarly, if we set $c=G(d)$ in the natural bijection above, then the right-hand hom-set contains the identity arrow $1_{G(d)}$. Let $\varepsilon_d$ denote its preimage under $\tau$. This arrow is a universal arrow from $F$ to $d$, and the function $d\mapsto \varepsilon_d$ defines a natural transformation from $FG$ to the identity functor $I_D$:

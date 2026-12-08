@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/universal-properties/universal-properties-ii-commutative-diagrams-cones-and-limits/","tags":["category_theory"],"updated":"2025-08-06T15:08:01-07:00","dg-note-properties":{"last updated":"2025-08-06T15:08:01-07:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties I - Inspiring Examples]]","[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal arrows and elements]]"],"tags":["category_theory"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/universal-properties/universal-properties-ii-commutative-diagrams-cones-and-limits/","tags":["category_theory"],"updated":"2026-12-08T15:27:25-08:00","dg-note-properties":{"last updated":"2026-12-08T15:27:25-08:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties I - Inspiring Examples]]","[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal arrows and elements]]"],"tags":["category_theory"]}}
 ---
 
 Many of our [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties I - Inspiring Examples\|inspiring examples]] of universal properties can be described by the following basic situation:
@@ -32,12 +32,12 @@ How do we formally encode the concept of a commutative diagram in a category, wi
 
 The general definition is as follows:
 
->[!note] Definition of a diagram of shape $J$
+>[!definition] Diagram of shape $J$
 >Let $C$ and $J$ be categories. A **diagram in $C$ of shape $J$** is a functor $F:J\to C$, i.e., an object of the [[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functor categories\|functor category]] $C^J$.
 
 Observe that this short definition really does encode the idea of a diagram in $C$ of "shape" $J$. If we visualize $J$ as some dots connected by some arrows, then a functor $F:J\to C$ assigns to each dot some object of $C$, and to each arrow between those dots some arrow in $C$. The commutativity of the resulting diagram is encoded in the fact that $J$ is a category and $F$ is a functor.
 
-> [!info] This is nothing new!
+> [!remark] This is nothing new!
 > In the definition above, there are no conditions on the categories $J$ and $C$, nor the functor $F:J\to C$ between them. Everything we say below can apply equally to *any* functor to $C$. Here we are simply considering examples of functors that correspond to diagrams (in our favorite category) of particular interest.
 
 ### Examples of diagrams of various shapes
@@ -69,7 +69,7 @@ This functor category is useful when studying [[40-49 Knowledge/41 Mathematics/C
 
 Now that we have a formal way to define a diagram of a given shape in our favorite category, we can repackage the notion of a cone to that diagram. We first observe that any single object $c$ in $C$ can be "turned into" a diagram in $C$ of shape $J$, using a very simple functor.
 
->[!note] Definition of the diagonal functor $\Delta:C\to  C^J$
+>[!definition] Diagonal functor $\Delta:C\to  C^J$
 >Suppose $C$ and $J$ are categories.  To each object $c\in C$ we can associate the constant functor $\Delta_c$, i.e., the functor that has value $c$ at each object $j\in J$ and value $1_c$ at each arrow of $J$.
 >
 >If $f:c\to c'$ is an arrow in $C$, then $\Delta_f:\Delta_c\Rightarrow \Delta_{c'}$ is the natural transformation that has the same value $f$ at each object $j\in J$.
@@ -95,7 +95,7 @@ This connects the image of $\Delta_c$ to the image of $\Delta_{c'}$, which is ex
 
 We can now officially define a cone from an object $c$ to a diagram of shape $J$ in $C$.
 
->[!note] Definition of cone to/from a diagram
+>[!definition] Cone to/from a diagram
 >Suppose $C$ and $J$ are categories, $c\in C$ is an object of $C$ and $F\in C^J$ is a diagram in $C$ of shape $J$. A **cone from $c$ to $F$** is an arrow $\tau$ in $C^J$ from $\Delta _c$ to $F$, i.e., a natural transformation $\tau:\Delta_c\Rightarrow F$.
 >
 > Similarly, a **cone from $F$ to $c$** is an arrow $\tau$ in $C^J$ from $F$ to $\Delta _c$, i.e., a natural transformation $\tau:F\Rightarrow\Delta_c$.
@@ -113,7 +113,7 @@ Observe that if we merge the two copies of $c$ (connected by the identity arrow)
 
 At last we can formalize the notion of a single object $r\in C$ "representing" (or "encoding") all of the information in a given commutative diagram in $C$. In terms of the language we've now established, we are really looking for a cone to the diagram through which all other cones uniquely factor. To be more precise, we define the following:
 
->[!note] Definition of the limit of a diagram
+>[!definition] Limit of a diagram
 >Suppose $C$ and $J$ are categories and $F\in C^J$ is a diagram in $C$ of shape $J$. A **limit of $F$** is a cone $\nu:\Delta_r\Rightarrow F$ through which all others cones to $F$ uniquely factor. The object $r$ of the limit cone is called the **limit** object of $F$ and is usually written $r=\operatorname{Lim }F$ (or sometimes $\displaystyle \varprojlim\, F$).
 >
 >Dually, a **colimit of $F$** is a cone $\nu:F\Rightarrow \Delta_r$ through which all others cones from $F$ uniquely factor. The object $r$ of the colimit cone is called the **colimit** object of $F$ and is usually written $r=\operatorname{Colim }F$ (or sometimes $\displaystyle \varinjlim\, F$).
@@ -149,7 +149,7 @@ When this limit exists, the limit object is usually called the **product** of $c
 - If $M$ is a given $R$-module and $\textbf{M}$ is the category of submodules of $M$, the diagram corresponds to a pair of submodules $N_1$ and $N_2$ of $M$. This limit always exists and is called their **intersection**, denoted $N_1\cap N_2$.
 
 
-> [!warning] Under Construction
+> [!remark] Under Construction
 > This section is currently under construction. More examples will be added eventually, including:
 > - products and coproducts
 > - powers and copowers

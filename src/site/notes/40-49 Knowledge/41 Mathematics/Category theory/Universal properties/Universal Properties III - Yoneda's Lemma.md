@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/universal-properties/universal-properties-iii-yoneda-s-lemma/","tags":["category_theory","quotes"],"updated":"2026-12-02T07:58:33-08:00","dg-note-properties":{"last updated":"2026-12-02T07:58:33-08:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties II - Commutative diagrams, cones and limits]]"],"tags":["category_theory","quotes"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/universal-properties/universal-properties-iii-yoneda-s-lemma/","tags":["category_theory","quotes"],"updated":"2026-12-08T15:28:20-08:00","dg-note-properties":{"last updated":"2026-12-08T15:29:08-08:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties II - Commutative diagrams, cones and limits]]"],"tags":["category_theory","quotes"]}}
 ---
 
 > [!quote] Euripides
@@ -83,7 +83,7 @@ In other words, there is a natural isomorphism $\tau:\operatorname{Hom}_{R\text{
 
 We first notice that in every universal property, we are always characterizing morphisms from an object (or dually, to an object) in terms of a "natural" bijection with some other info. To make this functorial, consider the following:
 
->[!note] Definition of hom functor
+>[!definition] Hom functor
 >For each object $c$ in a given category $C$, we can define a functor $H_c:C\to \textbf{Set}$ as follows:
 >- For each object $d\in C$, we let $H_c(d)=\operatorname{Hom}_C(c,d)$.
 >- For each arrow $f:d\to d'$, we let $H_c(f):H_c(d)\to H_c(d')$ be the set map that takes each morphism $g:c\to d$ to the morphism $f\circ g:c\to d'$.
@@ -122,7 +122,7 @@ $$H:C^{\operatorname{op}}\to \textbf{Set}^C.$$
 
 Note that the category $C^{\operatorname{op}}$ has the same objects as the category $C$, and each arrow in $C^{\operatorname{op}}$ from an object $c$ to an object $c'$ corresponds to an arrow $f:c'\to c$ in $C$. Because of this, and in an effort to avoid confusion, we often denote arrows in $C^{\operatorname{op}}$ by $f^{\operatorname{op}}:c\to c'$, where the corresponding arrow in $C$ is $f:c'\to c$. 
 
->[!summary] The hom-out functor
+>[!remark] The hom-out functor
 >For a given category $C$, we have defined a functor $H:C^{\operatorname{op}}\to \textbf{Set}^C$ as follows:
 >- For each object $c\in C^{\operatorname{op}}$ (which is the same as an object $c\in C$), we have $H(c)=H_c=\operatorname{Hom}_C(c,-)$. 
 >- For each arrow $f^{\operatorname{op}}:c\to c'$ in $C^{\operatorname{op}}$ (which corresponds to an arrow $f:c'\to c$ in $C$), the natural transformation $H(f^{\operatorname{op}}):H_c\Rightarrow H_{c'}$  is defined by "pre-composition with $f$," i.e., for each $d\in C$ the set map $H(f^{\operatorname{op}})_d:H_c(d)\to H_{c'}(d)$ is given by sending each arrow $g:c\to d$ to the arrow $g\circ f:c'\to d$.
@@ -142,7 +142,7 @@ Following the general principle of "knowing an object by knowing the maps from i
 
 And here we at last come to it, the great lemma of category theory:
 
->[!summary] Yoneda's Lemma
+>[!lemma] Yoneda's
 >Suppose $c$ is an object of a category $C$ and $F:C\to\textbf{Set}$ is a functor. Then there is a (natural!) bijection between the set of natural transformation $H_c\Rightarrow F$ and the set $F(c)$, given by sending each natural transformation $\tau:H_c\Rightarrow F$ to the element $\tau_c(1_c)\in F(c)$.
 >
 >In other words, there are (natural!) bijections
@@ -169,7 +169,7 @@ Let's check this diagram is commutative. Take an element $f$ in the top left, i.
 
 You might still worry that for two objects $c,c'\in C$, there are way more arrows between their images $H_c$ and $H_{c'}$ in the gigantic functor category $\textbf{Set}^C$ than there are between $c$ and $c'$ in the original category $C$.^[In other words, we might be worried the functor $H$ is not full.] We could also be worried that certain arrows $f_1, f_2:c\to c'$ in $C$ become identified when we consider their images in $H_c(f_1)$ and $H_c(f_2)$ in the functor category.^[In other words, we might be worried the functor $H$ is not faithful.] Fortunately, life is good. By taking $F=H_{c'}$ in Yoneda's Lemma, we immediately obtain the following corollary:
 
->[!summary] Corollary
+>[!corollary] Fully faithful
 >For any pair of objects $c, c'\in C$, each natural transformation $\tau:H_c\Rightarrow H_{c'}$ is of the form $\tau=H(f^{\operatorname{op}})$ for a unique arrow $f:c'\to c$ in $C$.
 
 Note that this corollary does indeed follow by taking $F=H_{c'}$ in Yoneda's Lemma, since we have a bijection from the set of natural transformations $\tau:H_c\Rightarrow H_{c'}$ to the set $H_{c'}(c)=\operatorname{Hom}_C(c',c)$, given by sending each natural transformation $\tau$ to $\tau_c(1_c)$, the latter of which is exactly an arrow $f:c'\to c$. Moreover, as we saw above, the naturality condition of $\tau$ guarantees that every set map $\tau_d:H_c(d)\to H_{c'}(d)$ is completely determined by $f$ and is given exactly by $f\circ -$.

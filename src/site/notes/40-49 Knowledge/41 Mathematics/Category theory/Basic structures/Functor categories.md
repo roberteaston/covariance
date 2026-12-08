@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/basic-structures/functor-categories/","tags":["category_theory"],"updated":"2025-10-07T20:42:48-07:00","dg-note-properties":{"last updated":"2025-10-07T20:42:48-07:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Categories]]","[[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors]]","[[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations]]","[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties III - Yoneda's Lemma]]"],"tags":["category_theory"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/basic-structures/functor-categories/","tags":["category_theory"],"updated":"2026-12-08T15:22:01-08:00","dg-note-properties":{"last updated":"2026-12-08T15:22:01-08:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Categories]]","[[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Functors]]","[[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations]]","[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties III - Yoneda's Lemma]]"],"tags":["category_theory"]}}
 ---
 
 The establishment of [[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations\|natural transformations]] between functors will allow us to formalize all sorts of concepts and informal definitions. First, let's see how they allow us to think of functors as objects worthy of study in and of themselves.
@@ -7,10 +7,10 @@ The establishment of [[40-49 Knowledge/41 Mathematics/Category theory/Basic stru
 ## Definition of a functor category
 ---
 
->[!note] Definition of a functor category
+>[!definition] Functor category
 >Suppose $C$ and $D$ are two categories. We denote the category of functors from $C$ to $D$ by $D^C$. The objects of this category are functors $F:C\to D$, and the arrows of this category are natural transformations $\tau:F\Rightarrow G$ between such functors. The composition operation is the [[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations#^0d81db\|vertical composition]] of such natural transformations.
 
-> [!question] Why this exponential notation?
+> [!remark] Why this exponential notation?
 > You might be wondering why we use this exponential-style notation for functor categories and not simply something like $\operatorname{Fun}(C,D)$ or even $\operatorname{Hom}_{\bf Cat}(C,D)$. The first few examples below should hint at a reason.
 
 One can verify that $D^C$ does indeed satisfy the axioms of a category. The fact that functors between two categories have a notion of arrows between them can be seen as a hint towards some inevitable "higher category theory." A conventional category (i.e., the type we've been studying) consists of objects and arrows, but nothing beyond that. When attempting to turn the lens of category theory on itself, however, we have discovered that the "category of categories" contains objects (categories), arrows (functors between categories) and arrows between the previous arrows (natural transformations between functors).

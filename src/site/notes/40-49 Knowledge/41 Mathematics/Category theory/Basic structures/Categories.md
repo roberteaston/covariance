@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/basic-structures/categories/","tags":["category_theory","quotes"],"updated":"2026-12-02T13:27:46-08:00","dg-note-properties":{"references":["[[Maclane - Categories for the Working Mathematician.pdf#page=20|Categories for the Working Mathematician]]","[[Riehl - Category Theory in Context.pdf#page=21|Category Theory in Context]]"],"last updated":"2026-12-02T13:27:46-08:00","related":["[[Examples of categories]]"],"tags":["category_theory","quotes"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/basic-structures/categories/","tags":["category_theory","quotes"],"updated":"2026-12-08T15:21:38-08:00","dg-note-properties":{"references":["[[Maclane - Categories for the Working Mathematician.pdf#page=20|Categories for the Working Mathematician]]","[[Riehl - Category Theory in Context.pdf#page=21|Category Theory in Context]]"],"last updated":"2026-12-08T15:21:38-08:00","related":["[[Examples of categories]]"],"tags":["category_theory","quotes"]}}
 ---
 
 ## Motivation
@@ -26,7 +26,7 @@ There is a second, less obvious benefit to studying category theory that I perso
 
 Any formal definition of *category* is admittedly a bit clunky, so remember the general idea: you have *objects* and you have *arrows* between those objects.
 
-> [!note] Definition of category
+> [!definition] Category
 > A **category** consists of the following data:
 > - A collection^[Here we use the word "collection" (as opposed to "set") to allow for set theory technicalities, such as a "class" of objects. For our purposes you can assume the objects of our categories form a set.] of **objects**
 > - A collection of **arrows**
@@ -79,17 +79,17 @@ Most ([[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Categori
 ## Set-theoretic issues
 ---
 
-> [!warning] Optional warning
+> [!remark] Optional warning
 > At the most fundamental and rigorous level, there are some technical logical issues that need to be addressed. This section briefly addresses those concerns, but this is nothing something we will worry about elsewhere.
 
 When attempting to study all objects of a certain type, it is easy to run into set-theoretic issues along the lines of [Russell's paradox](https://en.wikipedia.org/wiki/Russell%27s_paradox). A common convention is to assume there is a big enough set $U$, called a *universe*, such that all sets one needs to discuss are members of the set $U$. (There are some formal properties it needs to satisfy.) A set $X$ is then called **small** if it is a member of the universe. A set that is not in the universe is called **large**. (Some sources instead use the language of *sets* and *classes*.) The universe itself is necessarily large.
 
->[!note] Definition of small category
+>[!definition] Small category
 >A category is **small** if its collection of arrows is a small set.
 
 Since each object is uniquely associated with an identity arrow, in a small category the collection of objects is also a small set. Unfortunately, many of the [[40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Categories#Large categories\|common categories]] we encounter are not small, i.e., are **large**. 
 
->[!note] Definition of locally small
+>[!definition] Locally small
 >A category is **locally small** if for any pair of objects the collection of arrows between those objects is a small set.
 
 Will we worry about any of this? We will not. Instead, we will embrace the following quote:
@@ -121,7 +121,7 @@ With our convention of omitting identity arrows, we would visualize this categor
 
 The category ${\bf 1}$ is the **terminal object** in the (large) category of all (small) categories: for every (small) category $C$ there is a unique functor from $C$ to ${\bf 1}$.
 
-> [!note] Note
+> [!remark] Note
 > There are lots of categories that have a unique object but many arrows. Such categories are in (natural) bijection with monoids.
 
 Continuing the pattern above, the category denoted ${\bf 2}$ is the category with two objects and exactly one non-identity arrow. Since identity arrows are not usually included when sketching visual representations of categories, a picture of the category ${\bf 2}$ is
@@ -178,7 +178,7 @@ For example, in the category $\mathbf{Mat}_{\mathbf{R}}$ of real matrices, the a
 
 Note that composition is written algebraically right-to-left ("inside out"), so the composition of the two arrows above corresponds to the arrow labeled by the product of those matrices in the opposite (visual) order.
 
-> [!note] A rare case
+> [!remark] A rare case
 > This is the rare case of a category named after its arrows!
 
 ### Opposite categories

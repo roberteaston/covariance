@@ -1,12 +1,12 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/universal-properties/universal-arrows-and-elements/","tags":["category_theory"],"updated":"2025-03-31T12:48:03-07:00","dg-note-properties":{"last updated":"2025-03-31T12:48:03-07:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties I - Inspiring Examples]]"],"tags":["category_theory"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/universal-properties/universal-arrows-and-elements/","tags":["category_theory"],"updated":"2026-12-08T15:26:11-08:00","dg-note-properties":{"last updated":"2026-12-08T15:26:11-08:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties I - Inspiring Examples]]"],"tags":["category_theory"]}}
 ---
 
 There are [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties I - Inspiring Examples\|examples]] scattered all throughout mathematics in which an object is constructed with certain special properties (usually in relation to some diagram or system of information) and then shown to be "special" in some way amongst the collection of all objects with such properties. Such an object is then usually granted a unique name, often with reference to the diagram of information from which that object was constructed.
 
 It is possible in category theory to give a uniform description of these varied constructions. We first present a very abstract notion of *universal arrow*.
 
->[!note] Definition of universal arrow
+>[!definition] Universal arrow
 >Suppose $F:\mathcal{C}\to \mathcal{D}$ is a functor and $d\in \mathcal{D}$. A **universal arrow from $d$ to $F$** is a pair $(r,u)$ consisting of an object $r\in \mathcal{C}$ and an arrow $u:d\to F(r)$ such that to every other pair $(c,f)$ with $c\in \mathcal{C}$ and $f:d\to F(c)$ there is a unique arrow $h:r\to c$ with $f=F(h)\circ d$.
 >
 >In other words, every arrow $f$ to $F$ factors uniquely through the universal arrow $u$, as in the commutative diagram below:
@@ -23,7 +23,7 @@ Let $R$ be a ring and $U:R-\textbf{Mod}\to \textbf{Set}$ be the usual forgetful 
 
 A special case of the notion of *universal arrow* is that of a *universal element*.
 
->[!note] Definition of universal element
+>[!definition] Universal element
 >Suppose $\mathcal{C}$ is a category and $H:\mathcal{C}\to \textbf{Set}$ is a functor. A **universal element** of the functor $H$ is a pair $(r,e)$ consisting of an object $r\in\mathcal{C}$ and an element $e\in H(r)$ such that for every pair $(c,x)$ with $x\in H(c)$ there is a unique arrow $f:r\to c$ in $\mathcal{C}$ with $(Hf)(e) = x$.
 
 ### Example of universal elements: Quotient by equivalence relations
