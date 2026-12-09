@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-series/fourier-series-solutions-iii-series-representations-of-periodic-functions/","tags":["differential_equations"],"updated":"2025-08-05T11:40:48-07:00","dg-note-properties":{"references":[],"last updated":"2025-08-05T11:40:48-07:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions II - Periodic functions]]"],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-series/fourier-series-solutions-iii-series-representations-of-periodic-functions/","tags":["differential_equations"],"updated":"2026-12-08T16:20:36-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:20:36-08:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions II - Periodic functions]]"],"tags":["differential_equations"]}}
 ---
 
 ## Representing periodic functions with sine functions
@@ -77,7 +77,7 @@ Classically, this new sines-and-cosines form was the preferred form of Fourier s
 
 Recall^[Eventually I'm make a note on this and include the link here.] that the complex exponential function satisfies the following identity:
 
-> [!summary] Euler's Formula
+> [!theorem] Euler's Formula
 > For any real number $\theta$ we have the following equality of complex numbers:
 > 
 > $$e^{i\theta}=\cos(\theta)+i\sin(\theta).$$
@@ -115,7 +115,7 @@ $$\sin(\theta)=\frac{e^{i\theta}-e^{-i\theta}}{2i}.$$
 
 We can now freely convert back and forth between sines and cosines, and complex exponential functions:
 
-> [!summary] Conversion between sines-and-cosines and complex exponential functions
+> [!proposition] Conversion between sines-and-cosines and complex exponential functions
 > We have the following equalities, for all real values of $\theta$:
 > 
 > $$\begin{align*}
@@ -167,7 +167,7 @@ c_{-n} &= \frac{1}{2}(a_n+ib_n).
 
 It should now be reasonable to define:
 
-> [!note] Definition of complex Fourier series
+> [!definition] Complex Fourier series
 > A **complex Fourier series** is a series of the form
 > 
 > $$\sum_{m=-\infty}^{\infty} c_m e^{2\pi imt},$$

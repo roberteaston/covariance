@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/laplace-transform/laplace-transform-iv-convolution-redux/","tags":["differential_equations"],"updated":"2025-08-25T08:42:19-07:00","dg-note-properties":{"references":[],"last updated":"2025-08-25T08:42:19-07:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Laplace transform/Laplace transform III - The Shifting Theorems]]"],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/laplace-transform/laplace-transform-iv-convolution-redux/","tags":["differential_equations"],"updated":"2026-12-08T16:40:31-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:40:31-08:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Laplace transform/Laplace transform III - The Shifting Theorems]]"],"tags":["differential_equations"]}}
 ---
 
 Recall that for the Fourier transform we had
@@ -19,7 +19,7 @@ First note that, when dealing with the Laplace transform, we are now dealing wit
 
 Fortunately, it turns out that is the only thing we need to do:
 
-> [!note] Definition of convolution for functions defined on $[0,\infty)$
+> [!definition] Convolution for functions defined on $[0,\infty)$
 > Fr functions $f,g$ defined on $[0,\infty)$, their **convolution** is the function denoted $f\ast g$ defined by the integral formula
 > 
 > $$(f\ast g)(t) = \int_0^t f(t-x)g(x)\operatorname{d}x.$$

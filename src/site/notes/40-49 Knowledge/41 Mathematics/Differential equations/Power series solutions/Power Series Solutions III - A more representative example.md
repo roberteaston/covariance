@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/power-series-solutions/power-series-solutions-iii-a-more-representative-example/","tags":["differential_equations"],"updated":"2025-07-29T08:21:24-07:00","dg-note-properties":{"references":[],"last updated":"2025-07-29T08:21:24-07:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Power series solutions/Power Series Solutions II - First steps with power series]]"],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/power-series-solutions/power-series-solutions-iii-a-more-representative-example/","tags":["differential_equations"],"updated":"2026-12-08T16:41:52-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:41:52-08:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Power series solutions/Power Series Solutions II - First steps with power series]]"],"tags":["differential_equations"]}}
 ---
 
 ## A more representative example
@@ -87,7 +87,7 @@ First, notice how in this example the unknown coefficients $a_n$ end up expresse
 
 Second, notice how we didn't even try to find a general pattern for the $a_n$. Ideally we would find the pattern and give an explicit formula for every term. We would definitely want this in a real-world application. Unfortunately this is not always practical, especially as the differential equations get more complicated. For now, at least, we will have to content ourselves with simply finding enough terms, comforting ourselves with the knowledge that we can always go back and find additional terms if necessary.
 
-> [!question]
+> [!remark] Question
 > How many terms is enough? This is a critical question lacking an easy answer. We will therefore avoid thinking about this until later.
 
 

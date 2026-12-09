@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-series/fourier-series-solutions-vii-solving-differential-equations-with-fourier-series/","tags":["differential_equations"],"updated":"2025-08-13T09:25:44-07:00","dg-note-properties":{"references":[],"last updated":"2025-08-13T09:25:44-07:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions VI - Inner product spaces]]"],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-series/fourier-series-solutions-vii-solving-differential-equations-with-fourier-series/","tags":["differential_equations"],"updated":"2026-12-08T16:25:33-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:25:33-08:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions VI - Inner product spaces]]"],"tags":["differential_equations"]}}
 ---
 
 Let's see how we can sometimes use Fourier series to help us solve differential equations, including some partial differential equations. We will give two real-world examples, both involving a concept known as *heat flow*. In both cases, we will be dealing with two-variable functions, where our two variables are position $x$ and time $t$. In the first example, our function will be periodic in position, while in the second example it will be periodic in time.
@@ -72,7 +72,7 @@ By our choice of coordinate $x$, the function $u(x,t)$ is periodic in $x$ with p
    
    $$\displaystyle u(x,t)=\sum_{n=-\infty}^{\infty} c_n(t) e^{2\pi inx}.$$
 
-> [!note] Pay close attention to the variables
+> [!remark] Pay close attention to the variables
 > Imagine $u(x,t)$ is a family of functions of $x$, one function at each time $t$. Each of those functions is periodic in $x$, so we represent it as a linear combination of our favorite periodic functions in $x$, namely $e^{2\pi inx}$. The coefficients of those linear combinations presumably depend on $t$, however, which is why they're denoted $c_n(t)$.
 
 Before moving on, let's note that for each fixed value of $t$, the coefficient $c_n(t)$ of $e^{2\pi inx}$ is the Fourier coefficient of the function $u(x,t)$ at index $n$. In particular, the $n^{\text{th}}$ Fourier coefficient of $u(x,0)$ is the coefficient $c_n(0)$, and hence satisfies
@@ -112,7 +112,7 @@ $$c_n'(t) = -4\pi^2 n^2c_n(t)$$
 
 for every integer $n$.
 
-> [!note] A different kind of relation
+> [!remark] A different kind of relation
 > When we looked for power series (or Frobenius series) solutions, we always found the coefficients of the mystery series needed to satisfy a *recursion relation*. Here, however, we see that something different has happened: the coefficients of our mystery Fourier series need to satisfy *another differential equation*!
 
 You might think we've wasted our time, exchanging the problem of solving one differential equation for satisfying an entire family of new differential equations. Notice, however, that these new differential equations are ordinary, first-order, homogeneous, linear differential equations. If we fix $n$ for the moment, we can rewrite our new differential equation as
@@ -176,7 +176,7 @@ In this example, let us now imagine we've chosen a fixed position on the surface
    
    $$\displaystyle u(x,t)=\sum_{n=-\infty}^{\infty} c_n(x) e^{2\pi int}.$$
 
-> [!note] Compare with the previous example
+> [!remark] Compare with the previous example
 > Note that in this example our function $u(x,t)$ is assumed to be periodic in time $t$, not in position $x$. That means our Fourier series should be a combination of our basic periodic functions in $t$, namely $e^{2\pi int}$, where the coefficients depend on the position variable $x$.
 
 We now substitute this proposed Fourier series into our heat equation, this time finding that
@@ -240,7 +240,7 @@ A_n e^{\sqrt{2\pi |n|}(1-i)x}+B_n e^{-\sqrt{2\pi |n|}(1-i)x} &\text{ when }n<0
 \end{cases}
 $$
 
-> [!warning] Time to cheat
+> [!remark] Time to cheat
 > It turns out that, in our particular problem, our Fourier coefficients must have $A_n=0$ for all $n$. We will take that as a fact for now, but I encourage you to investigate what happens to our final solution (below) if we do not make that assumption.
 
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/power-series-solutions/power-series-solutions-i-from-polynomials-to-power-series/","tags":["differential_equations"],"updated":"2025-07-28T19:16:49-07:00","dg-note-properties":{"references":[],"last updated":"2025-07-28T19:16:49-07:00","related":[],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/power-series-solutions/power-series-solutions-i-from-polynomials-to-power-series/","tags":["differential_equations"],"updated":"2026-12-08T16:41:05-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:41:05-08:00","related":[],"tags":["differential_equations"]}}
 ---
 
 > [!quote] George Pólya
@@ -109,7 +109,7 @@ where eventually all remaining $a_i$ are zero. So we can just substitute this in
 
 At this point we are effectively working with power series. After all, the only difference between a power series and a polynomial is that a polynomial ends; i.e., at some point all coefficients are zero. So why not look for solutions given by power series? They include all polynomials, plus much more. This, then, will be our first strategy for solving differential equations. We are immediately faced with answering two important questions:
 
-> [!question] Two important questions
+> [!remark] Two important questions
 > 1. When is it a good idea to look for power series solutions? In other words, is there a way to know if a differential equation has a solution that can be represented by a power series?
 > 2. Assuming there exists a power series solution, how do we find it?
 

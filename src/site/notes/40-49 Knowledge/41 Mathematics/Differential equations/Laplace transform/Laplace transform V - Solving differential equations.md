@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/laplace-transform/laplace-transform-v-solving-differential-equations/","tags":["differential_equations"],"updated":"2025-08-23T14:54:02-07:00","dg-note-properties":{"references":[],"last updated":"2025-08-23T14:54:02-07:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Laplace transform/Laplace transform IV - Convolution redux]]"],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/laplace-transform/laplace-transform-v-solving-differential-equations/","tags":["differential_equations"],"updated":"2026-12-08T16:40:53-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:40:53-08:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Laplace transform/Laplace transform IV - Convolution redux]]"],"tags":["differential_equations"]}}
 ---
 
 Recall that, under some mild hypotheses, the Fourier transform had the following property when it came to take derivatives:
@@ -24,7 +24,7 @@ We should have taken more care with the bounds on the evaluated portion (e.g., u
 
 How about higher derivatives? It's not too hard to prove the following:
 
-> [!summary] Derivatives and the Laplace transform
+> [!proposition] Derivatives and the Laplace transform
 > If $f$ is a smooth function of exponential order $\alpha$, then
 > 
 > $$L(f^{(k)})(s) = s^k\cdot Lf-s^{k-1}f(0)-s^{k-2}f'(0)-\cdots -f^{(k-1)}(0).$$
@@ -61,7 +61,7 @@ Ly &= \frac{s+1}{s^2-s-6}\\
 
 $$y(t) = \frac{1}{5}e^{-2t}+\frac{4}{5}e^{3t}.$$
 
-> [!note] Something new
+> [!remark] Something new
 > Notice how the initial conditions are incorporated into the solution at the moment we use the Laplace transform? This is in contrast to most methods of solving differential equations, which find the general solution first and then impose the initial conditions at the very end.
 
 ### Example

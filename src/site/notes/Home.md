@@ -5,18 +5,18 @@
 ## Welcome to Covariance
 ---
 
-<p><span><div class="callout node-insert-event" data-callout="quote" data-callout-fold="" data-callout-metadata="" dir="auto"><div class="callout-title"><div class="callout-icon"><svg width="16" height="16"></svg></div><div class="callout-title-inner"><a class="internal-link" href="Riehl - Category Theory in Context.pdf#page=24" data-href="Riehl - Category Theory in Context.pdf#page=24" aria-label="Riehl - Category Theory in Context.pdf &gt; page=24" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Emily Riehl</a> | <a class="internal-link" href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Categories.md" data-href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Categories.md" aria-label="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Categories.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Categories</a></div></div><div class="callout-content">
-<p dir="auto">The search for the most useful set-theoretical foundations for category theory is a fascinating topic that unfortunately would require too long of a digression to explore. Instead, we sweep these foundational issues under the rug, not because these issues are not serious or interesting, but because they distract from the task at hand.</p>
+<p><span><div class="callout node-insert-event" data-callout="quote" data-callout-fold="" data-callout-metadata="" dir="auto"><div class="callout-title"><div class="callout-icon"><svg width="16" height="16"></svg></div><div class="callout-title-inner"> Eilenberg and Mac Lane in <em>Categories for the Working Mathematician</em> (p. 28) | <a class="internal-link" href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations.md" data-href="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations.md" aria-label="40-49 Knowledge/41 Mathematics/Category theory/Basic structures/Natural transformations.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Natural transformations</a></div></div><div class="callout-content">
+<p dir="auto">..."category" has been defined in order to be able to define "functor" and "functor" has been defined in order to be able to define "natural transformation."</p>
 </div></div></span></p>
 
 ## Recently updated notes
 ---
 
-| Note                                                                                                                                                                                                          | Last Updated                |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
-| [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties III - Yoneda's Lemma\|Universal Properties III - Yoneda's Lemma]]                                               | 3:29 PM - December 08, 2026 |
-| [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties II - Commutative diagrams, cones and limits\|Universal Properties II - Commutative diagrams, cones and limits]] | 3:27 PM - December 08, 2026 |
-| [[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal arrows and elements\|Universal arrows and elements]]                                                                       | 3:26 PM - December 08, 2026 |
+| Note                                                                                                                                                                                                                       | Last Updated                |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
+| [[40-49 Knowledge/41 Mathematics/Differential equations/Power series solutions/Power Series Solutions IV - Analytic functions and ordinary points\|Power Series Solutions IV - Analytic functions and ordinary points]] | 4:43 PM - December 08, 2026 |
+| [[40-49 Knowledge/41 Mathematics/Differential equations/Power series solutions/Power Series Solutions III - A more representative example\|Power Series Solutions III - A more representative example]]                 | 4:41 PM - December 08, 2026 |
+| [[40-49 Knowledge/41 Mathematics/Differential equations/Power series solutions/Power Series Solutions II - First steps with power series\|Power Series Solutions II - First steps with power series]]                   | 4:41 PM - December 08, 2026 |
 
 { .block-language-dataview}
 
@@ -76,40 +76,40 @@
 { .block-language-dataview}
 
 > [!summary]- Differential equations
->  | Note                                                                                                                                                                                                                                             | Last Updated               |
-> | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------- |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions I - A problem with power series\|Fourier series solutions I - A problem with power series]]                                                   | 3:38 PM - August 02, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions II - Periodic functions\|Fourier series solutions II - Periodic functions]]                                                                   | 9:03 AM - August 06, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions III - Series representations of periodic functions\|Fourier series solutions III - Series representations of periodic functions]]             | 11:40 AM - August 05, 2025 |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions IV - Computing Fourier coefficients\|Fourier series solutions IV - Computing Fourier coefficients]]                                           | 3:17 PM - August 06, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions V - Computing some Fourier series\|Fourier series solutions V - Computing some Fourier series]]                                               | 8:24 AM - August 07, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions VI - Inner product spaces\|Fourier series solutions VI - Inner product spaces]]                                                               | 12:49 PM - August 08, 2025 |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions VII - Solving differential equations with Fourier series\|Fourier series solutions VII - Solving differential equations with Fourier series]] | 9:25 AM - August 13, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform I - Pushing Fourier series to the limit\|Fourier transform I - Pushing Fourier series to the limit]]                                              | 2:45 PM - August 18, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform II - The Fourier transform and inverse transform\|Fourier transform II - The Fourier transform and inverse transform]]                            | 3:21 PM - August 18, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform III - Properties of the Fourier transform\|Fourier transform III - Properties of the Fourier transform]]                                          | 9:52 AM - August 19, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform IV - Derivatives\|Fourier transform IV - Derivatives]]                                                                                            | 2:06 PM - August 19, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform V - Convolution\|Fourier transform V - Convolution]]                                                                                              | 2:37 PM - August 19, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform VI - Solving differential equations\|Fourier transform VI - Solving differential equations]]                                                      | 3:20 PM - August 19, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Frobenius series solutions/Frobenius Series Solutions I - Slightly generalizing power series\|Frobenius Series Solutions I - Slightly generalizing power series]]                     | 3:30 PM - July 30, 2025    |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Frobenius series solutions/Frobenius Series Solutions II - Some illustrative examples\|Frobenius Series Solutions II - Some illustrative examples]]                                   | 3:30 PM - July 30, 2025    |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Frobenius series solutions/Frobenius Series Solutions III - Frobenius theory\|Frobenius Series Solutions III - Frobenius theory]]                                                     | 3:23 PM - August 02, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Laplace transform/Laplace transform I - Desperate times\|Laplace transform I - Desperate times]]                                                                                      | 1:41 PM - August 21, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Laplace transform/Laplace transform II - The inverse Laplace transform\|Laplace transform II - The inverse Laplace transform]]                                                        | 2:10 PM - August 21, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Laplace transform/Laplace transform III - The Shifting Theorems\|Laplace transform III - The Shifting Theorems]]                                                                      | 1:17 PM - August 22, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Laplace transform/Laplace transform IV - Convolution redux\|Laplace transform IV - Convolution redux]]                                                                                | 8:42 AM - August 25, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Laplace transform/Laplace transform V - Solving differential equations\|Laplace transform V - Solving differential equations]]                                                        | 2:54 PM - August 23, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Power series solutions/Power Series Solutions I - From polynomials to power series\|Power Series Solutions I - From polynomials to power series]]                                     | 7:16 PM - July 28, 2025    |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Power series solutions/Power Series Solutions II - First steps with power series\|Power Series Solutions II - First steps with power series]]                                         | 3:48 PM - July 28, 2025    |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Power series solutions/Power Series Solutions III - A more representative example\|Power Series Solutions III - A more representative example]]                                       | 8:21 AM - July 29, 2025    |
-> | [[40-49 Knowledge/41 Mathematics/Differential equations/Power series solutions/Power Series Solutions IV - Analytic functions and ordinary points\|Power Series Solutions IV - Analytic functions and ordinary points]]                       | 9:04 AM - July 31, 2025    |
+>  | Note                                                                                                                                                                                                                                             | Last Updated                |
+> | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------- |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions I - A problem with power series\|Fourier series solutions I - A problem with power series]]                                                   | 3:38 PM - August 02, 2025   |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions II - Periodic functions\|Fourier series solutions II - Periodic functions]]                                                                   | 4:19 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions III - Series representations of periodic functions\|Fourier series solutions III - Series representations of periodic functions]]             | 4:20 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions IV - Computing Fourier coefficients\|Fourier series solutions IV - Computing Fourier coefficients]]                                           | 4:21 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions V - Computing some Fourier series\|Fourier series solutions V - Computing some Fourier series]]                                               | 8:24 AM - August 07, 2025   |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions VI - Inner product spaces\|Fourier series solutions VI - Inner product spaces]]                                                               | 4:25 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions VII - Solving differential equations with Fourier series\|Fourier series solutions VII - Solving differential equations with Fourier series]] | 4:25 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform I - Pushing Fourier series to the limit\|Fourier transform I - Pushing Fourier series to the limit]]                                              | 4:26 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform II - The Fourier transform and inverse transform\|Fourier transform II - The Fourier transform and inverse transform]]                            | 4:35 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform III - Properties of the Fourier transform\|Fourier transform III - Properties of the Fourier transform]]                                          | 4:36 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform IV - Derivatives\|Fourier transform IV - Derivatives]]                                                                                            | 4:37 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform V - Convolution\|Fourier transform V - Convolution]]                                                                                              | 4:37 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform VI - Solving differential equations\|Fourier transform VI - Solving differential equations]]                                                      | 3:20 PM - August 19, 2025   |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Frobenius series solutions/Frobenius Series Solutions I - Slightly generalizing power series\|Frobenius Series Solutions I - Slightly generalizing power series]]                     | 4:38 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Frobenius series solutions/Frobenius Series Solutions II - Some illustrative examples\|Frobenius Series Solutions II - Some illustrative examples]]                                   | 3:30 PM - July 30, 2025     |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Frobenius series solutions/Frobenius Series Solutions III - Frobenius theory\|Frobenius Series Solutions III - Frobenius theory]]                                                     | 4:38 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Laplace transform/Laplace transform I - Desperate times\|Laplace transform I - Desperate times]]                                                                                      | 4:39 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Laplace transform/Laplace transform II - The inverse Laplace transform\|Laplace transform II - The inverse Laplace transform]]                                                        | 4:39 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Laplace transform/Laplace transform III - The Shifting Theorems\|Laplace transform III - The Shifting Theorems]]                                                                      | 4:40 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Laplace transform/Laplace transform IV - Convolution redux\|Laplace transform IV - Convolution redux]]                                                                                | 4:40 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Laplace transform/Laplace transform V - Solving differential equations\|Laplace transform V - Solving differential equations]]                                                        | 4:40 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Power series solutions/Power Series Solutions I - From polynomials to power series\|Power Series Solutions I - From polynomials to power series]]                                     | 4:41 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Power series solutions/Power Series Solutions II - First steps with power series\|Power Series Solutions II - First steps with power series]]                                         | 4:41 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Power series solutions/Power Series Solutions III - A more representative example\|Power Series Solutions III - A more representative example]]                                       | 4:41 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Differential equations/Power series solutions/Power Series Solutions IV - Analytic functions and ordinary points\|Power Series Solutions IV - Analytic functions and ordinary points]]                       | 4:43 PM - December 08, 2026 |
 > 
 { .block-language-dataview}
 
 > [!summary]- Field theory
->  | Note                                                                                                              | Last Updated            |
-> | ----------------------------------------------------------------------------------------------------------------- | ----------------------- |
-> | [[40-49 Knowledge/41 Mathematics/Field theory/A question about finite fields\|A question about finite fields]] | 10:26 AM - May 30, 2025 |
+>  | Note                                                                                                              | Last Updated                |
+> | ----------------------------------------------------------------------------------------------------------------- | --------------------------- |
+> | [[40-49 Knowledge/41 Mathematics/Field theory/A question about finite fields\|A question about finite fields]] | 4:12 PM - December 08, 2026 |
 > 
 { .block-language-dataview}
 
@@ -162,20 +162,20 @@
 { .block-language-dataview}
 
 > [!summary]- Representation theory
->  | Note                                                                                                                                            | Last Updated            |
-> | ----------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
-> | [[40-49 Knowledge/41 Mathematics/Representation theory/Basic definitions and examples/Representations of groups\|Representations of groups]] | 9:26 AM - July 08, 2025 |
+>  | Note                                                                                                                                            | Last Updated                |
+> | ----------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
+> | [[40-49 Knowledge/41 Mathematics/Representation theory/Basic definitions and examples/Representations of groups\|Representations of groups]] | 4:19 PM - December 08, 2026 |
 > 
 { .block-language-dataview}
 
 > [!summary]- Ring theory
->  | Note                                                                                                                                    | Last Updated             |
-> | --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ |
-> | [[40-49 Knowledge/41 Mathematics/Ring theory/Main theorems/Chinese Remainder Theorem\|Chinese Remainder Theorem]]                    | 9:26 AM - July 15, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Ring theory/Special types of rings/Division rings\|Division rings]]                                 | 9:54 AM - July 15, 2025  |
-> | [[40-49 Knowledge/41 Mathematics/Ring theory/Special types of rings/Graded rings\|Graded rings]]                                     | 7:25 AM - March 31, 2025 |
-> | [[40-49 Knowledge/41 Mathematics/Ring theory/Least common multiples\|Least common multiples]]                                        | 7:34 PM - July 21, 2024  |
-> | [[40-49 Knowledge/41 Mathematics/Ring theory/Special types of rings/Principal ideal domains (PIDs)\|Principal ideal domains (PIDs)]] | 6:29 AM - May 07, 2024   |
+>  | Note                                                                                                                                    | Last Updated                |
+> | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
+> | [[40-49 Knowledge/41 Mathematics/Ring theory/Main theorems/Chinese Remainder Theorem\|Chinese Remainder Theorem]]                    | 4:16 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Ring theory/Special types of rings/Division rings\|Division rings]]                                 | 4:17 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Ring theory/Special types of rings/Graded rings\|Graded rings]]                                     | 4:18 PM - December 08, 2026 |
+> | [[40-49 Knowledge/41 Mathematics/Ring theory/Least common multiples\|Least common multiples]]                                        | 7:34 PM - July 21, 2024     |
+> | [[40-49 Knowledge/41 Mathematics/Ring theory/Special types of rings/Principal ideal domains (PIDs)\|Principal ideal domains (PIDs)]] | 4:18 PM - December 08, 2026 |
 > 
 { .block-language-dataview}
 

@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-transform/fourier-transform-v-convolution/","tags":["differential_equations"],"updated":"2025-08-19T14:37:44-07:00","dg-note-properties":{"references":[],"last updated":"2025-08-19T14:37:44-07:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform IV - Derivatives]]"],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-transform/fourier-transform-v-convolution/","tags":["differential_equations"],"updated":"2026-12-08T16:37:29-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:37:29-08:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform IV - Derivatives]]"],"tags":["differential_equations"]}}
 ---
 
 Inspired by the previous example, we make the following definition:
 
-> [!note] Definition of the convolution product
+> [!definition] Convolution product
 > Given two functions $f$ and $g$ defined on $(-\infty, \infty)$, their **convolution** (or **convolution product**) is the function denoted $f\ast g$ defined by the integral formula
 > 
 > $$(f\ast g)(t) = \int_{-\infty}^{\infty} f(t-x)g(x)\operatorname{d}x,$$

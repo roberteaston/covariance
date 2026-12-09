@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-series/fourier-series-solutions-ii-periodic-functions/","tags":["differential_equations"],"updated":"2025-08-06T09:03:02-07:00","dg-note-properties":{"references":[],"last updated":"2025-08-06T09:03:02-07:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions I - A problem with power series]]"],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-series/fourier-series-solutions-ii-periodic-functions/","tags":["differential_equations"],"updated":"2026-12-08T16:19:58-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:19:58-08:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions I - A problem with power series]]"],"tags":["differential_equations"]}}
 ---
 
 We begin by recalling the definitions and basic properties of periodic functions.
 
-> [!note] Definition of periodic function
+> [!definition] Periodic function
 > A function $f(x)$ is **periodic** if there is some number $T>0$ such that
 > 
 > $$f(x+T) = f(x).$$
@@ -22,7 +22,7 @@ $$
 
 In other words, if the values of $f$ repeat every $T$ units, then they also repeat every $2T$ units, and every $3T$ units, and so on. If there is a smallest positive period $T_0$ for $f$, then we call $T_0$ the **fundamental period** of $f$. In that case, every period of $f$ is a positive integer multiple of $T_0$. For the functions we'll be dealing with, every non-constant periodic function has a fundamental period.
 
-> [!warning] Constant functions?
+> [!remark] Constant functions?
 > We do count constant functions as periodic, but they are not given a fundamental period. Instead, we simply say they are periodic with every period $T>0$.
 
 For reasons we will soon see, it can be useful to list all periods of a periodic function $f$, rather than simply the fundamental period.
@@ -41,7 +41,7 @@ The function $f(x)=\cos(\pi x)$ is periodic with periods $T=2, 4, 6, \ldots$
 
 ![cos(pi_x).png\|600](/img/user/90-99%20Meta/91%20Images/Differential%20equations/cos(pi_x).png)
 
-> [!note]
+> [!remark]
 > Observe that if $f(x)$ is periodic with period $T$, then for each $a\neq 0$ the function $f(ax)$ is periodic with period $\frac{T}{|a|}$. Scaling the input by $a$ compresses the graph horizontally by a factor of $|a|$. (If $a<0$, it also reflects the graph across the $y$-axis.)
 
 ### Example

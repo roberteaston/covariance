@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/laplace-transform/laplace-transform-ii-the-inverse-laplace-transform/","tags":["differential_equations"],"updated":"2025-08-21T14:10:55-07:00","dg-note-properties":{"references":[],"last updated":"2025-08-21T14:10:55-07:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Laplace transform/Laplace transform I - Desperate times]]"],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/laplace-transform/laplace-transform-ii-the-inverse-laplace-transform/","tags":["differential_equations"],"updated":"2026-12-08T16:39:57-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:39:57-08:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Laplace transform/Laplace transform I - Desperate times]]"],"tags":["differential_equations"]}}
 ---
 
 When dealing with the Fourier transform, the inverse transform had a simple integral formula almost identical to the Fourier transform itself:
@@ -64,7 +64,7 @@ $$L^{-1}\left(\frac{s}{s^2+b^2}\right) = \cos(bt).$$
 
 So, in summary we have:
 
-> [!summary] The "Fab Four" inverse Laplace formulas
+> [!proposition] The "Fab Four" inverse Laplace formulas
 > 1. $L^{-1}\left(\frac{1}{s^m}\right)=\frac{t^{m-1}}{(m-1)!}$ for $m\geq 1$
 > 2. $L^{-1}\left(\frac{1}{s-a}\right) = e^{at}$
 > 3. $L^{-1}\left(\frac{1}{s^2+b^2}\right)=\frac{1}{b}\sin(bt)$

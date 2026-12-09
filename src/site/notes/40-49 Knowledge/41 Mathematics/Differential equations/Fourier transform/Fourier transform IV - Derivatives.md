@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-transform/fourier-transform-iv-derivatives/","tags":["differential_equations"],"updated":"2025-08-19T14:06:08-07:00","dg-note-properties":{"references":[],"last updated":"2025-08-19T14:06:08-07:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform III - Properties of the Fourier transform]]"],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-transform/fourier-transform-iv-derivatives/","tags":["differential_equations"],"updated":"2026-12-08T16:37:07-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:37:07-08:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform III - Properties of the Fourier transform]]"],"tags":["differential_equations"]}}
 ---
 
 ## The Fourier transform and derivatives
@@ -7,7 +7,7 @@
 
 We have been slowly analyzing how the Fourier transform interacts with the other operations we can perform on functions, and now it is time to finally ask:
 
-> [!question] The Fourier transform and derivatives
+> [!remark] The Fourier transform and derivatives
 > How does the Fourier transform interact with the derivative operator? In other words, how does $\mathcal{F}(f')$ relate to $\mathcal{F}f$?
 
 Let's begin by making the following assumptions:
@@ -42,7 +42,7 @@ $$\mathcal{F}(f'')=(2\pi is)^2\cdot \mathcal{F}f,$$
 
 and so on.
 
-> [!summary] The Fourier transform and differentiation
+> [!proposition] The Fourier transform and differentiation
 > Under some mild assumptions (detailed above), we have the following formula:
 > 
 > $$\mathcal{F}(f^{(k)})=(2\pi is)^k\cdot \mathcal{F}f.$$

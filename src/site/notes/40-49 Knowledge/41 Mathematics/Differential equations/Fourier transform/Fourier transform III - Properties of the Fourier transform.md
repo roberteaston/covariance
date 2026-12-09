@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-transform/fourier-transform-iii-properties-of-the-fourier-transform/","tags":["differential_equations"],"updated":"2025-08-19T09:52:50-07:00","dg-note-properties":{"references":[],"last updated":"2025-08-19T09:52:50-07:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform II - The Fourier transform and inverse transform]]"],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-transform/fourier-transform-iii-properties-of-the-fourier-transform/","tags":["differential_equations"],"updated":"2026-12-08T16:36:16-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:36:16-08:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform II - The Fourier transform and inverse transform]]"],"tags":["differential_equations"]}}
 ---
 
 The Fourier transform (and inverse transform) enjoys a long list of very nice properties.
@@ -147,7 +147,7 @@ $$\int_{-\infty}^{\infty} f(at+b)e^{-2\pi its}\operatorname{d}t=\frac{e^{\frac{2
 
 In any case, the integral on the right-hand side is exactly the Fourier transform of $f$, only evaluated at $\frac{s}{a}$ instead of at $s$. We have therefore proven the following:
 
-> [!summary] The stretch-and-shift property of the Fourier transform
+> [!proposition] The stretch-and-shift property of the Fourier transform
 > Suppose $f$ has a Fourier transform and $a,b$ are real numbers (with $a\neq 0$). Let $g(t)=f(at+b)$. Then 
 > 
 > $$(\mathcal{F}g)(s) = \frac{1}{|a|}e^{\frac{2\pi isb}{a}}\cdot (\mathcal{F}f)\left(\frac{s}{a}\right).$$

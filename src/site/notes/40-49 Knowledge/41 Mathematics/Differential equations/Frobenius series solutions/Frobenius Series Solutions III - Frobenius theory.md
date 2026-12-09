@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/frobenius-series-solutions/frobenius-series-solutions-iii-frobenius-theory/","tags":["differential_equations"],"updated":"2025-08-02T15:23:38-07:00","dg-note-properties":{"references":[],"last updated":"2025-08-02T15:23:38-07:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Frobenius series solutions/Frobenius Series Solutions II - Some illustrative examples]]"],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/frobenius-series-solutions/frobenius-series-solutions-iii-frobenius-theory/","tags":["differential_equations"],"updated":"2026-12-08T16:38:49-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:38:49-08:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Frobenius series solutions/Frobenius Series Solutions II - Some illustrative examples]]"],"tags":["differential_equations"]}}
 ---
 
 Given how tedious it can be to search for Frobenius series solutions to a given differential equation, it would be nice to have some "forecasting" information that would let us know:
@@ -13,7 +13,7 @@ We will briefly outline answers to those questions here, although we won't provi
 
 First we need a measure of "how bad" a singularity is for a (second-order, linear, homogeneous) differential equation.
 
-> [!note] Definition of regular singular point
+> [!definition] Regular singular point
 > Consider the differential equation
 > 
 > $$y''+p(x)y'+q(x)y=0.$$
@@ -50,7 +50,7 @@ The point $x_0$ is:
 
 Here's our first bit of good news:
 
-> [!summary] Frobenius series solutions at regular singular points
+> [!proposition] Frobenius series solutions at regular singular points
 > Suppose $x_0$ is a regular singular point of the differential equation
 > 
 > $$y''+p(x)y'+q(x)y=0.$$
@@ -59,7 +59,7 @@ Here's our first bit of good news:
 
 We can even say a bit more. Let's stick to the case $x_0=0$ for simplicity.
 
-> [!summary] The indicial equation
+> [!proposition] The indicial equation
 > Suppose $x_0=0$ is a regular singular point of the differential equation
 > 
 > $$y''+p(x)y'+q(x)y=0.$$
@@ -120,7 +120,7 @@ $$
 
 But we are assuming $a_0\neq 0$, so we cannot both have $a_1=-a_0$ and $a_1=0$. Our recursion relation is giving an inconsistent (or incompatible) set of equations. There is no Frobenius solution when $r=-\frac{1}{2}$.
 
-> [!warning] Warning
+> [!remark] Warning
 > It is tempting to solve the recursion relation for $a_m$, finding that $a_m=\frac{1}{m(m-2)}a_{m-1}$ and declaring that for $m=2$ one has $a_2=\frac{1}{2\cdot 0}a_1$, which is a "divide by zero" error. *This is not correct and is not a valid contradiction.* The equation $m(m-2)a_m=a_{m-2}$ is valid for all $m\geq 1$, but the equation $a_m=\frac{1}{m(m-2)}a_{m-1}$ is only valid when we have not divided by zero, i.e., for all $m\geq 1$ *except* $m=2$. For $m=2$, we must stick with the original equation, which is still valid.
 
 It turns out that the second solution is of the form

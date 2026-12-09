@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/universal-properties/universal-properties-iii-yoneda-s-lemma/","tags":["category_theory","quotes"],"updated":"2026-12-08T15:28:20-08:00","dg-note-properties":{"last updated":"2026-12-08T15:29:08-08:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties II - Commutative diagrams, cones and limits]]"],"tags":["category_theory","quotes"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/category-theory/universal-properties/universal-properties-iii-yoneda-s-lemma/","tags":["category_theory","quotes"],"updated":"2026-12-08T15:29:08-08:00","dg-note-properties":{"last updated":"2026-12-08T15:29:08-08:00","related":["[[40-49 Knowledge/41 Mathematics/Category theory/Universal properties/Universal Properties II - Commutative diagrams, cones and limits]]"],"tags":["category_theory","quotes"]}}
 ---
 
 > [!quote] Euripides

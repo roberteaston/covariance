@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-series/fourier-series-solutions-iv-computing-fourier-coefficients/","tags":["differential_equations"],"updated":"2025-08-06T15:17:33-07:00","dg-note-properties":{"references":[],"last updated":"2025-08-06T15:17:33-07:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions III - Series representations of periodic functions]]"],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-series/fourier-series-solutions-iv-computing-fourier-coefficients/","tags":["differential_equations"],"updated":"2026-12-08T16:21:36-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:21:36-08:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions III - Series representations of periodic functions]]"],"tags":["differential_equations"]}}
 ---
 
 We will now answer one of three main questions about Fourier series:
 
-> [!question]
+> [!remark] Question
 > If a periodic function $f$ can be represented by a (complex) Fourier series, then what are the coefficients in that Fourier series?
 
 ## Representation by power series
@@ -110,12 +110,12 @@ $$
 \end{align*}
 $$
 
-> [!warning]
+> [!remark] Warning
 > It is not always safe to interchange the order of integration and infinite summation, but we won't worry about that danger here.
 
 In summary, we've shown:
 
-> [!summary] Integral formula for complex Fourier series coefficients
+> [!proposition] Integral formula for complex Fourier series coefficients
 > Suppose $f(t)$ is a periodic function with period $1$. If
 > 
 > $$f(t)=\sum_{n=-\infty}^{\infty} c_n e^{2\pi int}$$
@@ -136,7 +136,7 @@ $$\int_{-\frac{1}{2}}^{\frac{1}{2}} f(t)e^{-2\pi int}\operatorname{d}t$$
 
 when the function $f(t)$ is known to have some type of symmetry about the origin.
 
-> [!note] New notation for the complex Fourier coefficients
+> [!notation] Complex Fourier coefficients
 > It is very common to write $\hat{f}(n)$ for the complex Fourier coefficient $c_n$ in the above result. In other words, they are the numbers that satisfy
 > 
 > $$\hat{f}(n)=\int_0^1 f(t)e^{-2\pi int}\operatorname{d}t.$$
@@ -255,7 +255,7 @@ $$\hat{f}(-3)=\frac{5}{2}i,\quad \hat{f}(-1)=-\frac{1}{2}+\frac{1}{2}i,\quad \ha
 and all other $\hat{f}(n)=0$.
 
 
-> [!note] Observation
+> [!remark] Observation
 > Look at how much easier it was to compute $\hat{f}(n)$ using the identities! Just as with computing Taylor series, sometimes it can really pay off not to rely exclusively on the integral formula to compute Fourier coefficients.
 
 ## Suggested next notes

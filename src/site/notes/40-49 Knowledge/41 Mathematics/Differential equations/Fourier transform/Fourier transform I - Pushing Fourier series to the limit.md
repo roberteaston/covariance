@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-transform/fourier-transform-i-pushing-fourier-series-to-the-limit/","tags":["differential_equations"],"updated":"2025-08-18T14:45:04-07:00","dg-note-properties":{"references":[],"last updated":"2025-08-18T14:45:04-07:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions III - Series representations of periodic functions]]"],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-transform/fourier-transform-i-pushing-fourier-series-to-the-limit/","tags":["differential_equations"],"updated":"2026-12-08T16:26:21-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:26:21-08:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions III - Series representations of periodic functions]]"],"tags":["differential_equations"]}}
 ---
 
 We are about to discover the Fourier *transform* as the natural answer to the following:
 
-> [!question] Question
+> [!remark] Question
 > Can we extend the machinery of the Fourier series to non-periodic function?
 
 ## Recap of the periodic situation
@@ -60,7 +60,7 @@ $$c_n = \frac{1}{T}\int_0^T f(t)e^{-\frac{2\pi int}{T}}\operatorname{d}t.$$
 
 We can now ask the question:
 
-> [!question] Can we let $T\to \infty$?
+> [!remark] Can we let $T\to \infty$?
 > In other words, what happens if $f$ is not periodic? Can we make sense of some type of limit of the above situation?
 
 Let's try answering this question in a particular (hopefully insightful) example.
@@ -94,7 +94,7 @@ Similarly, if we wanted a function that was "on" for $1$-second intervals every 
 
 In general, for every $T > 1$ let's let $\Pi_T(t)$ denote the function that is periodic with period $T$ and takes the value $1$ on $[-\frac{1}{2},\frac{1}{2}]$. This function takes the value $1$ on every interval of the form $[kT-\frac{1}{2},kT+\frac{1}{2}]$, and is $0$ elsewhere.
 
-> [!note] Observations
+> [!remark] Observations
 > 1. The function $\Pi_T(t)$ is periodic with period $T>0$, so it makes sense to consider its corresponding complex Fourier series.
 > 2. The function $\Pi_T(t)$ agrees with the function $\Pi(t)$ on the interval of width $T-1$ centered at the origin. In particular, for each fixed value of $t$ we always have $\displaystyle \lim_{T\to \infty}\Pi_T(t) = \Pi(t)$. So it looks like our functions $\Pi_T(t)$ are "converging" to the original function $\Pi(t)$.
 
@@ -131,7 +131,7 @@ Ignoring questions of convergence, the conventional approach would be to subdivi
 
 We would then evaluate the integrand at the values $s=\ldots,-\frac{2}{T},-\frac{1}{T},0,\frac{1}{T},\frac{2}{T},\ldots$, i.e., at all points of the form $s=\frac{n}{T}$ where $n\in {\bf Z}$. 
 
-> [!warning] A small but fixable issue
+> [!remark] A small but fixable issue
 > We should note that the integrand is not actually defined exactly at $s=0$, but we'll see shortly that as $s$ approaches $0$ the values of the integrand simply approach $1$. In other words, the integrand has a removable discontinuity at $s=0$, which can be removed by setting the value of the integrand to $1$ at $s=0$.
 
 With the above minor fix in mind, the Riemann sum for the above definite integral is
@@ -152,7 +152,7 @@ $$\begin{align*}
 
 In other words, the Fourier series for the periodic functions $\Pi_T(t)$ seem to converge to an integral representation of the non-periodic function $\Pi(t)$.
 
-> [!question] An immediate question
+> [!remark] An immediate question
 > The Fourier *series* for a periodic function seems to have been replaced by some type of Fourier *integral* for our non-periodic function. During this change, the Fourier coefficients (which were a sequence of complex numbers) were replaced by a single new *function*, in this case the function $\frac{\sin(\pi s)}{\pi s}$.
 > 
 > How did this function arise? How is it related to our original function $\Pi(t)$?

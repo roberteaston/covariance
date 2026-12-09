@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-series/fourier-series-solutions-vi-inner-product-spaces/","tags":["differential_equations"],"updated":"2025-08-08T12:49:43-07:00","dg-note-properties":{"references":[],"last updated":"2025-08-08T12:49:43-07:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions V - Computing some Fourier series]]"],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-series/fourier-series-solutions-vi-inner-product-spaces/","tags":["differential_equations"],"updated":"2026-12-08T16:25:01-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:25:01-08:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier series/Fourier series solutions V - Computing some Fourier series]]"],"tags":["differential_equations"]}}
 ---
 
 > [!warning]
@@ -34,15 +34,15 @@ $$|{\bf v}|^2 = |v_1|^2+|v_2|^2+\cdots +|v_n|^2 = v_1\overline{v_1}+v_2\overline
 
 With this in mind, it should seem reasonable to extend the dot product on ${\bf R}^n$ to vectors in ${\bf C}^n$$ as follows:
 
-> [!note] Definition of dot product on ${\bf C}^n$
-> Given vectors ${\bf v}=\langle v_1, v_2,\ldots, v_n\rangle$ and ${\bf w}=\langle w_1, w_2,\ldots, w_n\rangle$ in ${\bf C}^n$, we define their **dot product** to be the complex number denoted ${\bf v}\bullet {\bf w}$ given by
+> [!definition] Inner product on ${\bf C}^n$
+> Given vectors ${\bf v}=\langle v_1, v_2,\ldots, v_n\rangle$ and ${\bf w}=\langle w_1, w_2,\ldots, w_n\rangle$ in ${\bf C}^n$, we define their **inner product** to be the complex number denoted $({\bf v}, {\bf w})$ given by
 > 
-> $${\bf v}\bullet {\bf w} = \sum_{k=1}^n v_k\overline{w_k}.$$
+> $$({\bf v}, {\bf w}) = \sum_{k=1}^n v_k\overline{w_k}.$$
 
 
-Notice that if ${\bf v}$ and ${\bf w}$ happen to have real entries, then this new dot product is the same as our old dot product (since complex conjugation doesn't do anything to real numbers). Also, with this definition we always have
+Notice that if ${\bf v}$ and ${\bf w}$ happen to have real entries, then this new inner product is the same as our old dot product (since complex conjugation doesn't do anything to real numbers). Also, with this definition we always have
 
-$$|{\bf v}|^2 = {\bf v}\bullet {\bf v},$$
+$$|{\bf v}|^2 = ({\bf v}, {\bf v})$$
 
 both for vectors in ${\bf C}^n$ and ${\bf R}^n$.
 
@@ -50,9 +50,9 @@ both for vectors in ${\bf C}^n$ and ${\bf R}^n$.
 ## Extending the dot product to functions
 ---
 
-Using the dot product on ${\bf C}^n$ defined above as inspiration, we define the following:
+Using the inner product on ${\bf C}^n$ defined above as inspiration, we define the following:
 
-> [!note] A definition of an inner product on functions
+> [!definition] Inner product on functions
 > Suppose $f,g:[0,1]\to {\bf C}$ are nice^[We'll decide what "nice" means later.] complex-valued functions on $[0,1]$. We define their **inner product** to be the complex number denoted $(f,g)$ given by
 > 
 > $$(f,g)=\int_0^1 f(t)\overline{g(t)}\operatorname{d}t.$$
@@ -83,7 +83,7 @@ $${\bf e}_1 = \begin{bmatrix} 1 \\ 0 \\ \vdots \\ 0\end{bmatrix}, \quad{\bf e}_2
 This collection of vectors has many nice properties.
 - The fact that they form a basis for ${\bf C}^n$ means that every vector in ${\bf C}^n$ can be written uniquely as a linear combination of these vectors.
 - Each of these vectors is a unit vector, i.e., $|{\bf e}_k|=1$ for every $k=1,\ldots , n$.
-- These vectors are **mutually orthogonal**, i.e., ${\bf e}_k\bullet {\bf e}_j =0$ whenever $k\neq j$.
+- These vectors are **mutually orthogonal**, i.e., $({\bf e}_k, {\bf e}_j) =0$ whenever $k\neq j$.
 
 The second two properties above provide a super quick and easy way to write a given vector ${\bf v}$ in ${\bf C}^n$ as a linear combination of these basis vectors. Indeed, if we first suppose
 
@@ -92,16 +92,16 @@ $${\bf v}=\sum_{k=1}^n c_k {\bf e}_k,$$
 then for each $j=1,\ldots, n$ we can dot product both sides of the above equality with ${\bf e}_j$ to obtain
 
 $$\begin{align*}
-{\bf v}\bullet {\bf e}_j &=\left(\sum_{k=1}^n c_k{\bf e}_k\right)\bullet {\bf e}_j\\
-&= \sum_{k=1}^n c_k({\bf e_k}\bullet {\bf e}_j)\\
+({\bf v}, {\bf e}_j) &=\left(\left(\sum_{k=1}^n c_k{\bf e}_k\right), {\bf e}_j\right)\\
+&= \sum_{k=1}^n c_k({\bf e_k}, {\bf e}_j)\\
 &= c_k,
 \end{align*}$$
 
-since those dot products are all zero except in the one case when $k=j$, for which ${\bf e}_j\bullet {\bf e}_j = |{\bf e}_j|^2=1$.
+since those dot products are all zero except in the one case when $k=j$, for which $({\bf e}_j, {\bf e}_j) = |{\bf e}_j|^2=1$.
 
 In other words, we always have
 
-$${\bf v} = \sum_{k=1}^n ({\bf v}\bullet {\bf e}_k){\bf e}_k.$$
+$${\bf v} = \sum_{k=1}^n ({\bf v},{\bf e}_k){\bf e}_k.$$
 
 ### Extending the above ideas to our world of periodic functions
 

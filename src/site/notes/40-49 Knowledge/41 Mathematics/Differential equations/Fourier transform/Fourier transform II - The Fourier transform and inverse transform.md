@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-transform/fourier-transform-ii-the-fourier-transform-and-inverse-transform/","tags":["differential_equations"],"updated":"2025-08-18T15:21:01-07:00","dg-note-properties":{"references":[],"last updated":"2025-08-18T15:21:01-07:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform I - Pushing Fourier series to the limit]]"],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/fourier-transform/fourier-transform-ii-the-fourier-transform-and-inverse-transform/","tags":["differential_equations"],"updated":"2026-12-08T16:35:26-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:35:26-08:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform I - Pushing Fourier series to the limit]]"],"tags":["differential_equations"]}}
 ---
 
 Inspired by the [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform I - Pushing Fourier series to the limit#The takeaway\|previous example]] and ignoring any technical issues (such as convergence), we have been led to define the following:
 
-> [!note] Definition of the Fourier transform and inverse transform
+> [!definition] Fourier transform and inverse transform
 > The **Fourier transform** of a function $f(t)$ is the function $F(s)$ defined by the integral
 > 
 > $$F(s)=\int_{-\infty}^{\infty} f(t)e^{-2\pi its}\operatorname{d}t,$$
@@ -17,7 +17,7 @@ Inspired by the [[40-49 Knowledge/41 Mathematics/Differential equations/Fourier 
 > 
 > if the integral exists. The function $f$ is sometimes denoted $\mathcal{F}^{-1}F$ or $\check{F}$.
 
-> [!warning] Convention warning
+> [!remark] Convention warning
 > Although our definition of the Fourier transform seems like the most natural one, as an evolution of the Fourier series, in practice there are many competing definitions. Some sources switch the roles of what we have called the Fourier transform and the inverse Fourier transform. Some use the integral
 > 
 > $$F(s)=\frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty} f(t)e^{-its}\operatorname{d}t,$$
@@ -40,12 +40,12 @@ $$(\mathcal{F}\Pi)(s) = \int_{-\infty}^{\infty} \Pi(t)e^{-2\pi its}\operatorname
 
 If we believe the rectangle function $\Pi(t)$ is a "fundamental" function, then its Fourier transform probably deserves to be considered fundamental, as well. Indeed, it is often given a name:
 
-> [!note] Definition of the $\operatorname{sinc}$ function
+> [!definition] The $\operatorname{sinc}$ function
 > Define the function $\operatorname{sinc}$ (pronounced "sink") by
 > 
 > $$\operatorname{sinc}(s)=\begin{cases}\frac{\sin(\pi s)}{\pi s},&\text{ for }s\neq 0\\1,&\text{ for }s=0\end{cases}.$$
 
-> [!warning] Convention warning
+> [!remark] Convention warning
 > As with the definition of the Fourier transform, not all sources agree on this definition of the $\operatorname{sinc}$ function. Some instead use the function $\frac{\sin(s)}{s}$.
 
 So, we can now say $\mathcal{F}\Pi = \operatorname{sinc}$. Also, for reference, here's a bit of the graph of the $\operatorname{sinc}$ function:

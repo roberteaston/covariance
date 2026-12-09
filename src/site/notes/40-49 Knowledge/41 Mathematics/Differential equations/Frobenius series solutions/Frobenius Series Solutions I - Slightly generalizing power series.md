@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/frobenius-series-solutions/frobenius-series-solutions-i-slightly-generalizing-power-series/","tags":["differential_equations"],"updated":"2025-07-30T15:30:23-07:00","dg-note-properties":{"references":[],"last updated":"2025-07-30T15:30:23-07:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Power series solutions/Power Series Solutions IV - Analytic functions and ordinary points]]"],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/frobenius-series-solutions/frobenius-series-solutions-i-slightly-generalizing-power-series/","tags":["differential_equations"],"updated":"2026-12-08T16:38:09-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:38:09-08:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Power series solutions/Power Series Solutions IV - Analytic functions and ordinary points]]"],"tags":["differential_equations"]}}
 ---
 
 ## Motivating examples
@@ -59,7 +59,7 @@ Such a series is called a *Frobenius series*.
 ## Frobenius series
 ---
 
-> [!note] Definition of a Frobenius series
+> [!definition] Frobenius series
 > A **Frobenius series centered at $x_0$** is a series of the form
 > 
 > $$S(x) = (x-x_0)^r \sum_{n=0}^{\infty} a_n (x-x_0)^n,$$
@@ -105,7 +105,7 @@ and
 
 $$y'' = \sum_{n=0}^{\infty} (n+r)(n+r-1)a_n x^{n+r-2}.$$
 
-> [!note] A note on the initial value of the index
+> [!remark] A note on the initial value of the index
 > Notice that the sums for both $y'$ and $y''$ start at $n=0$, unlike what happened in the case when $y$ was a power series. In this case, since we don't know what $r$ is, there is no reason to think that the $n=0$ term in the original Frobenius series is actually a constant, and so we don't know that it will vanish when we take the first derivative.
 
 Plugging this into the left-hand side of our differential equation, we find
@@ -164,7 +164,7 @@ a_3 &= -\frac{4}{3^2}a_2 = -\frac{4}{9}a_2 = -\frac{2}{3}a_0\\
 \end{align*}
 $$
 
-> [!note] You might see a pattern
+> [!remark] You might see a pattern
 > In this particular case you might notice that the general formula is given $a_m = (-1)^n \frac{m+1}{m!}a_0$ for $m\geq 1$, but we're usually not so lucky.
 
 In any case, we've discovered that there *are* Frobenius series solutions to our original differential equation, and they are all of the form

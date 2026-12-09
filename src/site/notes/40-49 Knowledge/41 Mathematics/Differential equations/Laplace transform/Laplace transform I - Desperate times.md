@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/laplace-transform/laplace-transform-i-desperate-times/","tags":["differential_equations"],"updated":"2025-08-21T13:41:52-07:00","dg-note-properties":{"references":[],"last updated":"2025-08-21T13:41:52-07:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform VI - Solving differential equations]]"],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/laplace-transform/laplace-transform-i-desperate-times/","tags":["differential_equations"],"updated":"2026-12-08T16:39:46-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:39:46-08:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Fourier transform/Fourier transform VI - Solving differential equations]]"],"tags":["differential_equations"]}}
 ---
 
 We've defined the Fourier transform of a function $f(t)$ by the integral formula
@@ -8,7 +8,7 @@ $$(\mathcal{F}f)(s)=\int_{-\infty}^{\infty} f(t)e^{-2\pi its}\operatorname{d}t,$
 
 provided the integral converges. We then saw that this transform has loads of nice properties, with a nearly symmetric inverse transform and the potential to provide an incredible new way to solve differential equations. However, we also discovered one glaring issue:
 
-> [!warning] Trouble in paradise
+> [!remark] Trouble in paradise
 > For most of our "familiar" functions, the above integral does not converge!
 
 Our transform integral doesn't converge for polynomials, sine, cosine, basic exponential functions, etc. It doesn't even converge for the constant function $f(t)=1$!
@@ -32,7 +32,7 @@ $$\int_0^{\infty} f(t)e^{-ts}\operatorname{d}t.$$
 
 And that's our new transform! Notice that it really only make sense to apply it to functions defined on $[0,\infty)$, since it won't incorporate any information of a function defined beyond that:
 
-> [!note] Definition of the Laplace transform
+> [!definition] The Laplace transform
 > For each function $f$ defined on $[0,\infty)$, the **Laplace transform** of $f$ is the function denoted $(Lf)(s)$ defined by
 > 
 > $$(Lf)(s) =\int_0^{\infty} f(t)e^{-ts}\operatorname{d}t,$$
@@ -47,7 +47,7 @@ In particular, we hope it can help us solve differential equations!
 
 Before we start investigating this new transform, let's point out that it's clear this new transform is certainly still *linear*:
 
-> [!summary] Linearity of the Laplace transform
+> [!proposition] Linearity of the Laplace transform
 > Suppose $f$ and $g$ are functions on $[0,\infty)$ that have Laplace transforms. Then:
 > 1. $L(f+g)=Lf+Lg$
 > 2. $L(c\cdot f) = c\cdot Lf$
@@ -85,7 +85,7 @@ $$L(t)=\frac{1}{s^2}\quad (\text{for }s>0)$$
 
 In fact, it's not terribly hard to prove the following general rule:
 
-> [!summary] The Laplace transform of monomials
+> [!proposition] The Laplace transform of monomials
 > For each integer $n\geq 0$, one has
 > 
 > $$L(t^n) = \frac{n!}{s^{n+1}}\quad (\text{for }s>0)$$
@@ -109,7 +109,7 @@ L(e^{at})(s) &= \int_0^{\infty} e^{at}e^{-ts}\operatorname{d}t\\
 
 Let's add that to our official list:
 
-> [!summary] Laplace transform of basic exponential functions
+> [!proposition] Laplace transform of basic exponential functions
 > For each number $a$, one has
 > 
 > $$L(e^{at}) = \frac{1}{s-a}\quad (\text{for }s>a).$$
@@ -134,7 +134,7 @@ L(\sin(bt)) &= L\left(\frac{e^{ibt}-e^{-ibt}}{2i}\right)\\
 
 It turns out this is correct, as is a very similar formula that's produced when one tries the same trick for $\cos(bt)$. So let's collect those two results here:
 
-> [!summary] Laplace transforms of sine and cosine functions
+> [!proposition] Laplace transforms of sine and cosine functions
 > For each number $b$, one has
 > 
 > $$\begin{align*}
@@ -148,7 +148,7 @@ It turns out this is correct, as is a very similar formula that's produced when 
 
 We tinkered with the Fourier transform to produce a transform that we *hoped* existed for more functions. Based on our examples above, that goal appears to have been achieved. In fact, it turns out that now any function $f(t)$ that doesn't grow *too fast* has a Laplace transform. More precisely, we have the following:
 
-> [!summary] Existence of the Laplace transform
+> [!proposition] Existence of the Laplace transform
 > Suppose $f(t)$ is a piecewise continuous function on $[0,\infty)$ and there are constants $M, \alpha$ such that
 > 
 > $$|f(t)|\leq Me^{\alpha t}$$

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/power-series-solutions/power-series-solutions-iv-analytic-functions-and-ordinary-points/","tags":["differential_equations"],"updated":"2025-07-31T09:04:45-07:00","dg-note-properties":{"references":[],"last updated":"2025-07-31T09:04:45-07:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Power series solutions/Power Series Solutions III - A more representative example]]"],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/power-series-solutions/power-series-solutions-iv-analytic-functions-and-ordinary-points/","tags":["differential_equations"],"updated":"2026-12-08T16:43:19-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:43:19-08:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Power series solutions/Power Series Solutions III - A more representative example]]"],"tags":["differential_equations"]}}
 ---
 
 Our goal in this not is to give some type of answer to the question "When can we find a power series solution to a differential equation?" We begin by recalling a few basic facts about power series. We then analyze the case of second-order, linear, homogeneous differential equations. As we will eventually see, that situation is already complicated enough.
@@ -19,12 +19,12 @@ A big part of Calculus III is building up the machinery to make sense of power s
 
 Part of the usefulness of power series is that "most" functions can be represented by power series, at least locally. More precisely, we say a function  is **analytic at $x_0$** if it can be represented by a power series near , i.e., if there is a power series $P(x)$ centered at  such that $f(x)=P(x)$ for all  in some open interval  containing .
 
-> [!warning]
+> [!remark] Warning
 > The word "analytic" can only be used to describe a function. It cannot be used to describe a differential equation.
 
 In fact, we can say even more.
 
-> [!summary] Taylor's Formula
+> [!proposition] Taylor's Formula
 > If $f$ is analytic at $x_0$, then $f$ is infinitely differentiable at $x_0$ and there is an open interval $I$ containing $x_0$ such that for all $x$ in $I$ one has
 > $$
 > f(x)=\sum_{n=0}^{\infty} \frac{f^{(n)}(x_0)}{n!}(x-x_0)^n.
@@ -59,7 +59,7 @@ At this point you might be wondering how to tell when a given function $f$ is an
 
 Fortunately there's good news. As far as we're concerned, "most" functions that we deal with are analytic at all points in their domain. Polynomials are analytic everywhere. So are the functions $e^x$, $\sin(x)$ and $\cos(x)$. Products of analytic functions are analytic, as are sums and differences. And ratios of analytic functions are analytic everywhere they're defined, i.e., everywhere *except* where the denominator vanishes. For our purposes we are going to be mostly concerned with **rational functions**, which are ratios of polynomials. For those functions, we conveniently have the following result.
 
-> [!summary] Radius of convergence for rational functions
+> [!proposition] Radius of convergence for rational functions
 > Suppose $f(x)=\frac{g(x)}{h(x)}$, where $g$ and $h$ are polynomials with no common zeroes. Let $x_0$ be any points where $h(x_0)\neq 0$. Then $f$ is analytic at $x_0$, and the power series representation for $f$ at $x_0$ has radius of convergence $R$, where $R$ is the minimum distance (in the complex plane) from $x_0$ to the zeroes of $h$.
 
 The zeroes of the denominator $h$ are called the **poles** of $f$. If we choose a center $x_0$ for our power series representation of $f$, then the radius of convergence of that series is the distance from $x_0$ to the nearest pole of $f$.
@@ -77,7 +77,7 @@ Using the quadratic formula, the poles of $f$ are at $x=2$ and $x=-1\pm i$. It f
 
 Using the distance formula, the distances from 0 to those three poles are 2, $\sqrt{2}$, and $\sqrt{2}$, respectively, so the minimum distance from 0 to any of the poles is $\sqrt{2}$. By our above theorem, the Maclaurin series for $f$ thus has radius of convergence $R=\sqrt{2}$.
 
-> [!note]
+> [!remark]
 > The best part of the above theorem is that it tells us radii of convergence without having to work out explicit formulas for Taylor series and then run Ratio Tests, computations that could be exceedingly tedious.
 
 ## Ordinary points of differential equations
@@ -91,18 +91,18 @@ $$
 
 We call this the **standard form** of the differential equation.
 
-> [!note]
+> [!remark]
 > You don't have to put your differential equation into standard when *solving* for a power series solution. This form is only needed when *analyzing* the differential equation, to determine whether looking for a power series solution is a good idea.
 
 We can now answer the following:
 
-> [!question]
+> [!remark] Question
 > For which points $x_0$ does this differential equation possess a solution that is analytic at $x_0$, i.e., that can be represented by a power series centered at $x_0$?
 
 
 The following theorem gives *sufficient* (but not *necessary*) conditions to guarantee success:
 
-> [!summary] Radius of convergence of power series solutions
+> [!theorem] Radius of convergence of power series solutions
 > Suppose $p$ and $q$ are analytic at $x_0$ Then the general solution to the differential equation
 > 
 > $$y''+p(x)y'+q(x)y=0$$
@@ -111,14 +111,14 @@ The following theorem gives *sufficient* (but not *necessary*) conditions to gua
 
 In other words, as long as the coefficient functions $p$ and $q$ are analytic at our chosen center $x_0$, then so is the general solution. And that means we can find it using our power series method. Let's introduce a new term to describe this situation.
 
-> [!note] Definitions of ordinary and singular points
+> [!definition] Ordinary and singular points
 > Consider the differential equation
 > 
 > $$y''+p(x)y'+q(x)y=0.$$
 > 
 > We say $x_0$ is an **ordinary point** of the differential equation if *both* $p$ and $q$ are analytic at $x_0$. We say $x_0$ is a **singular point** of the differential equation if either $p$ or $q$ (or both!) is not analytic at $x_0$.
 
-> [!warning]
+> [!remark] Warning
 > Again note that a differential equation cannot be said to be analytic. The word "analytic" only applies to a function.
 
 ### Example
@@ -131,7 +131,7 @@ $$
 
 This differential equation is already in standard form, so the coefficient functions are the constant functions $p(x)=0$ and $q(x)=1$. Since constant functions are analytic everywhere, this means every point $x_0$ is an ordinary point of this differential equation. By our theorem above, it follows that the general solution is analytic everywhere, as well, so we could find it using a power series (centered at wherever we liked). Moreover, the radii of convergence for the power series representations of $p$ and $q$ are both infinity, so the general solution to our differential equation is guaranteed to also have infinite radius of convergence.
 
-> [!note]
+> [!remark]
 > Polynomials can be viewed as finite power series. Since polynomials are defined everywhere, they have infinite radius of convergence when viewed as power series.
 
 ### Example
@@ -237,7 +237,7 @@ $$
 
 i.e., the trivial solution $y(x)=0$.
 
-> [!warning]
+> [!remark] Warning
 > We will see in the next chapter that it can be critically important when solving a recursion equation like the one above to check to see if we have any danger of dividing by zero. For this equation, that amounts to asking whether there are any values of $m$ for which $4m(m-1)-3=0$. One can quickly find that the roots of this equation are $m=\frac{3}{2}$ and $m=-\frac{1}{2}$. Since we are only considering integers $m\geq 2$, there is no danger here for us.
 
 For a linear, homogeneous differential equation, this is the only thing that can "go wrong" when looking for a power series solution centered at 0. The trivial solution is always a solution, and in this case it was the only solution that could be represented by a power series centered at 0. Nothing especially catastrophic has happened, other than us wasting our time and coming up empty handed. If you're a pessimist, this is what you should expect to happen when your desired center is a singular point of the differential equation. In the next example, however, we will see that this is always a chance that things might still work out.

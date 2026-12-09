@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/power-series-solutions/power-series-solutions-ii-first-steps-with-power-series/","tags":["differential_equations"],"updated":"2025-07-28T15:48:46-07:00","dg-note-properties":{"references":[],"last updated":"2025-07-28T15:48:46-07:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Power series solutions/Power Series Solutions I - From polynomials to power series]]"],"tags":["differential_equations"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/differential-equations/power-series-solutions/power-series-solutions-ii-first-steps-with-power-series/","tags":["differential_equations"],"updated":"2026-12-08T16:41:18-08:00","dg-note-properties":{"references":[],"last updated":"2026-12-08T16:41:18-08:00","related":["[[40-49 Knowledge/41 Mathematics/Differential equations/Power series solutions/Power Series Solutions I - From polynomials to power series]]"],"tags":["differential_equations"]}}
 ---
 
 ## The general strategy
@@ -34,7 +34,7 @@ $$
 y''=2a_2+6a_3x+12a_4x^2+20a_5x^3\cdots
 $$
 
-> [!note]
+> [!remark]
 > You can see one disadvantage of not using summation notation: each time we take a derivative we have one fewer written term. In this current example, by the time we hit the sixth derivative we would have $y^{(6)}=\cdots$, which is not very much information at all! We can always go back and add more terms, but using summation notation at the outset is probably the ideal solution.
 
 
@@ -47,7 +47,7 @@ y''+y&=\left(2a_2+6a_3x+12a_4x^2+20a_5x^3\cdots\right)+\left(a_0+a_1x+a_2x^2+a_3
 \end{align*}
 $$
 
-> [!warning]
+> [!remark] Warning
 > Note that we can't write down the terms for $x^4$ and beyond, since we haven't explicitly listed those terms in $y''$.
 
 
@@ -133,7 +133,7 @@ $$
 y''= \sum_{n=2}^{\infty} n(n-1)a_nx^{n-2}.
 $$
 
-> [!question]
+> [!remark] Question
 > Why does the summation for $y'$ begin at $n=1$? The term in $y$ when  was the constant $a_0$, the derivative of which is 0, so that term has "disappeared" from the sum for $y'$. You may see some authors insist that the sum for $y'$ starts at $n=0$. Why is that also correct? Notice that if you substitute $n=0$ into our formula for the sum for $y'$, the result is $0\cdot a_0 x^{-1}$, which just so happens to equal 0. So the result is technically correct, although it amounts to declaring that the derivative of 1 is $\frac{0}{x}$. Is that something you really want to do? It's also a risky decision, since there are examples of manipulating series in which tricks like that do *not* work.
 
 
@@ -175,7 +175,7 @@ y''+y&= \sum_{n=2}^{\infty} n(n-1)a_nx^{n-2}+\sum_{n=0}^{\infty} a_n x^n\\
 \end{align*}
 $$
 
-> [!note] A happy coincidence
+> [!remark] A happy coincidence
 > It is convenient that both sums now begin at $m=0$, but that is only a happy coincidence in this example.
 
 

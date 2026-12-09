@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/field-theory/a-question-about-finite-fields/","tags":["field_theory"],"updated":"2025-05-30T10:26:01-07:00","dg-note-properties":{"last updated":"2025-05-30T10:26:01-07:00","tags":["field_theory"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/field-theory/a-question-about-finite-fields/","tags":["field_theory"],"updated":"2026-12-08T16:12:54-08:00","dg-note-properties":{"last updated":"2026-12-08T16:12:54-08:00","tags":["field_theory"]}}
 ---
 
 ## Background
@@ -14,7 +14,7 @@ For each positive integer $m$ let's write ${\bf Z}_m$ for the (commutative) ring
 
 We also have very precise information about the entire lattice of subgroups of a finite cyclic group:
 
->[!summary] Subgroups of finite cyclic groups
+>[!proposition] Subgroups of finite cyclic groups
 > Suppose $G$ is a finite cyclic group of order $m$, i.e, $G\cong {\bf Z}_m$. Then for every subgroup $H\leq G$ we have:
 > - $H$ is cyclic; and
 > - $|H|$ divides $|G|$.
@@ -40,10 +40,10 @@ Quick summary of the above facts: Every finite field $F$ has order $p^n$ for som
 
 We need the following foundational result from field theory, which is sneakier to prove than it might seem:
 
->[!summary] Groups of units of fields
+>[!proposition] Groups of units of fields
 >Suppose $F$ is any field and $F^{\times}$ is its group of (multiplicative) units. Then every finite subgroup of $F^{\times}$ is cyclic. 
 
->[!note] Corollary
+>[!corollary] Groups of units of finite fields
 > Suppose $F$ is a finite field of order $p^n$. Then $F^{\times}\cong {\bf Z}_{p^n-1}$.
 
 So, if we're wondering about the subgroups of $F^{\times}$ for a finite field, we just need to understand the subgroups of the cyclic group ${\bf Z}_{p^n-1}$. Fortunately, the result above tells us the entire lattice structure for the subgroups of ${\bf Z}_{p^n-1}$: there is a unique subgroup $H$ of order $d$ for each divisor $d$ of $p^n-1$, and for two such subgroups $H, K\leq F^{\times}$ we have $H\leq K$ exactly when $|H|$ divides $|K|$.
@@ -63,7 +63,7 @@ We can make things easier on ourself by imposing some conditions on $k$. For exa
 
 Now we can answer the following question:
 
->[!question] A question about $k^{\text{th}}$ powers in finite fields
+>[!remark] A question about $k^{\text{th}}$ powers in finite fields
 >Suppose $F$ is a finite field of order $p^n$ and $k$ is a positive integer that divides $p^n-1$. Let $H={\bf Z}_p^{\times}$ and let $K\leq F^{\times}$ be the subgroup of $k^{\text{th}}$ powers in $F^{\times}$. When do we have $H\leq K$?
 
 In this case, we have $|H|=p-1$ and (based on our work above) $|K|=\frac{p^n-1}{k}$. Using our basic theory about subgroups of the finite cyclic group $F^{\times}$, we can answer the question: we have $H\leq K$ exactly when $p-1$ divides $\frac{p^n-1}{k}$.

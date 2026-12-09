@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/representation-theory/basic-definitions-and-examples/representations-of-groups/","tags":["representation_theory"],"updated":"2025-07-08T09:26:18-07:00","dg-note-properties":{"references":null,"related":null,"last updated":"2025-07-08T09:26:18-07:00","tags":["representation_theory"]}}
+{"dg-publish":true,"permalink":"/40-49-knowledge/41-mathematics/representation-theory/basic-definitions-and-examples/representations-of-groups/","tags":["representation_theory"],"updated":"2026-12-08T16:19:15-08:00","dg-note-properties":{"references":null,"related":null,"last updated":"2026-12-08T16:19:15-08:00","tags":["representation_theory"]}}
 ---
 
-> [!warning] Warning
+> [!remark] Warning
 > This page is currently under construction. Consider everything here tentative until this warning is removed.
 
 ## Types of representations
@@ -11,7 +11,7 @@
 In this note we will stick to representations of groups, but in the back of our minds we should consider the extent to which we can extend these concepts to other structures.
 ### Matrix representations over a field
 
-> [!note] Definition of matrix representation of a group
+> [!definition] Matrix representation of a group
 > Let $G$ be a group and $F$ be a field. A **matrix representation of $G$ over $F$** is a group morphism
 > 
 > $$\phi:G\to \operatorname{GL}_n(F),$$
@@ -26,7 +26,7 @@ In other words, a matrix representation of $G$ assigns to each group element $g\
 
 ### Vector space representations
 
-> [!note] Definition of vector space representation of a group
+> [!definition] Vector space representation of a group
 > Let $G$ be a group and $F$ be a field. A **vector space representation of $G$ over $F$** is a group morphism
 > 
 > $$\phi:G\to \operatorname{GL}(V),$$
@@ -41,7 +41,7 @@ In other words, a matrix representation of $G$ assigns to each group element $g\
 
 ### Permutation representations
 
-> [!note] Definition of a matrix representation of a group
+> [!definition] Matrix representation of a group
 > Let $G$ be a group. A **permutation representation of $G$** is a group morphism
 > 
 > $$\phi:G\to S_X,$$
@@ -54,7 +54,7 @@ In other words, a matrix representation of $G$ assigns to each group element $g\
 
 ### Representations in your favorite category
 
-> [!note] Definition of a matrix representation of a group
+> [!definition] Matrix representation of a group
 > Let $G$ be a group and $C$ be a category. A **representation of $G$ in $C$** is a group morphism
 > 
 > $$\phi:G\to \operatorname{Aut}_C(c),$$
