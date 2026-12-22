@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/10-19-teaching/14-algebra-qual/past-exams/","updated":"2026-08-28T12:47:24-07:00","dg-note-properties":{"last updated":"2026-08-28T12:47:24-07:00"}}
+{"dg-publish":true,"permalink":"/10-19-teaching/14-algebra-qual/past-exams/","updated":"2026-12-22T13:37:44-08:00","dg-note-properties":{"last updated":"2026-12-22T13:37:44-08:00"}}
 ---
 
 Looking for past exams? I am working on collecting copies of the actual historical exams (i.e., the original PDFs), but for now the most recent exams have been recreated here:
